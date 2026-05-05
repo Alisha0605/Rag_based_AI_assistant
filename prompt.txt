@@ -1,0 +1,8 @@
+ I am teaching dsa array part  here are video subtitle  chunks containing video title ,video number , start time in second , end time in seconds ,the text at that time :
+
+[{"title":"Queue","number":"08","start":569.0,"end":574.28,"text":" It's just a simple principle of queue that we use in our day to day life."},{"title":"Queue","number":"08","start":569.0,"end":574.28,"text":" It's just a simple principle of queue that we use in our day to day life."},{"title":"Queue","number":"08","start":569.0,"end":574.28,"text":" It's just a simple principle of queue that we use in our day to day life."},{"title":"Queue","number":"08","start":569.0,"end":574.28,"text":" It's just a simple principle of queue that we use in our day to day life."},{"title":"Queue","number":"08","start":490.6,"end":493.4,"text":" So DQ is double ended queue."}]
+
+-----------------------------------------
+
+"what is a queue "
+user asked the question related to video chunks, you have to answer in a human way(don't mention the above format,it's just for you )where and how much content is taught where(in which video and at what timestamp) and guide the user to go that video . If user asks unrealted questions tell him that you can answers only related to the course 

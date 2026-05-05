@@ -1,0 +1,999 @@
+{
+    "chunks": [
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 0.0,
+            "end": 6.16,
+            "text": " We are going to cover hash table in two videos. In the first video which is this video we will be"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 6.16,
+            "end": 12.48,
+            "text": " looking at what is hash table, the different big O complexities and we will implement hash table"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 12.48,
+            "end": 18.64,
+            "text": " in python. In the second video we will look at how to handle collisions using chaining and linear"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 18.64,
+            "end": 24.0,
+            "text": " probem and we'll do the implementation of those two different approaches. At the end of the second"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 24.0,
+            "end": 29.12,
+            "text": " video we will also have an interesting exercise for you so make sure you watch both the videos"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 29.12,
+            "end": 36.0,
+            "text": " and most importantly you do exercises at the end of video number two. Let's say you have stock"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 36.0,
+            "end": 42.480000000000004,
+            "text": " prices data coming into this csv file and here you have a date and the price of the stock on"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 42.480000000000004,
+            "end": 50.16,
+            "text": " a given day. You want to write a program which can give you the price based on a day. Now one way you"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 50.16,
+            "end": 56.96,
+            "text": " can implement this is by writing this program. I have launched my jupyter notebook and here I am"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 56.96,
+            "end": 65.04,
+            "text": " reading the file and going through the lines one by one splitting them by comma and then"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 65.04,
+            "end": 73.2,
+            "text": " storing day and price into an array. So when I print the array it looks something like this."
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 75.84,
+            "end": 82.72,
+            "text": " It is a two-dimensional array or a list where each of the element is another list where the"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 82.72,
+            "end": 89.67999999999999,
+            "text": " zeroth element in that sub list is the day and the first element is the price. Now if you want to"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 89.67999999999999,
+            "end": 98.32,
+            "text": " know what was the price on let's say march 9 then you can write a simple for loop saying for element"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 98.96000000000001,
+            "end": 112.48,
+            "text": " in stock prices if element zero is equal to march 9 then you have found your element so print"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 113.67999999999999,
+            "end": 123.03999999999999,
+            "text": " element one. So this program tells you that on march 9 the price was 302. While using a list"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 123.03999999999999,
+            "end": 129.12,
+            "text": " works here but it is not very efficient because imagine if your file size is let's say million"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 129.12,
+            "end": 136.32,
+            "text": " records and the date that you are looking at is towards the end then you have to run those many"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 136.32,
+            "end": 144.4,
+            "text": " iterations. So the complexity of this program is order of n to find a price based on a day"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 144.4,
+            "end": 153.51999999999998,
+            "text": " it is order of n complexity. In python there is dictionary which can do the same thing in order"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 153.51999999999998,
+            "end": 158.95999999999998,
+            "text": " of one which is a constant time operation and let me show you how you can do that. So here"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 159.92000000000002,
+            "end": 169.60000000000002,
+            "text": " I'm going to copy the same code and one change I'm making is replacing list with a dictionary. So my"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 169.60000000000002,
+            "end": 175.92000000000002,
+            "text": " stock price is a dictionary now and if it is a dictionary you know you can add a key by using"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 175.92000000000002,
+            "end": 184.88,
+            "text": " this index operator you can just say that thing is equal to price okay and when you print the"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 184.88,
+            "end": 192.4,
+            "text": " dictionary it looks something like this where each of the days are key and then you have value as a"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 192.4,
+            "end": 202.56,
+            "text": " price so now when you want to find a price on march 9 it is very simple you do this and it"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 202.56,
+            "end": 210.4,
+            "text": " immediately gives you the price so you can compare array and a dictionary here and you can see that"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 210.4,
+            "end": 216.8,
+            "text": " in this particular case using dictionary makes more sense because this operation is order of one"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 216.8,
+            "end": 223.76,
+            "text": " now we are going to look into internal implementation of a dictionary so dictionary implements"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 223.76,
+            "end": 229.76,
+            "text": " hash table so hash table is the underlying data structure and we will see how you can get order"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 229.76,
+            "end": 237.44,
+            "text": " of one complexity for this search operation when you store your data as two-dimensional list in the"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 237.44,
+            "end": 242.48,
+            "text": " memory it was stored something like this where the first element is your day then the second element"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 242.48,
+            "end": 248.16,
+            "text": " is your price and so on okay so these are like contiguous memory locations on your ram"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 249.28,
+            "end": 257.52,
+            "text": " when you use dictionary on the other hand the way it will store this thing in ram is first let's say"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 257.52,
+            "end": 265.36,
+            "text": " it will allocate a list of some size let's say a size of 10 and then it takes march 6 first"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 265.36,
+            "end": 275.84000000000003,
+            "text": " somehow it will map march 6 to a specific element in the list and to get the index of the element"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 275.84000000000003,
+            "end": 282.24,
+            "text": " in that particular list you use hash function and we will see what this hash function is later on"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 282.24,
+            "end": 289.6,
+            "text": " but all the hash function is doing is converting your string key into an index into an array"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 290.48,
+            "end": 298.0,
+            "text": " similarly you can apply hash function for all other keys find out an index into an array"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 298.0,
+            "end": 303.6,
+            "text": " and store those elements at that index so it is that simple okay so if you think about it if you"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 303.6,
+            "end": 310.08000000000004,
+            "text": " have an array usually you use integer index correct so let's say this is my array my integer index is"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 310.08000000000004,
+            "end": 318.32000000000005,
+            "text": " zero two and so on in hash map all you have is a string index so for example it's ultimately the"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 318.32,
+            "end": 327.76,
+            "text": " effect that you're getting is you can use string index in your hash map or hash table by the way"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 327.76,
+            "end": 333.68,
+            "text": " people sometimes people call it hash map hash table they all are same okay hash table hash map are"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 334.4,
+            "end": 340.88,
+            "text": " internal data structure and dictionary is a python specific implementation of hash table so"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 341.6,
+            "end": 348.48,
+            "text": " there the question arises is how did you get number nine from march 6 so we use hash function"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 348.48,
+            "end": 354.08,
+            "text": " so what is this hash function there are different ways of implementing hash function i am going to"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 354.08,
+            "end": 362.08,
+            "text": " show you one way which is using ASCII numbers so i will take each of these letters in this key so"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 362.08,
+            "end": 367.84,
+            "text": " you can see march 6 including the space by the way for each of these letter i will find out the"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 367.84,
+            "end": 377.11999999999995,
+            "text": " ASCII value so here in the ASCII table you can see that the value of m here is 109 similarly a here"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 377.11999999999995,
+            "end": 387.84,
+            "text": " is 97 i added all this value into a sum and since the size of my array is 10 if you want to get an"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 387.84,
+            "end": 393.76,
+            "text": " index between 0 and 9 you all know from the mathematics that you can do mode operation"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 393.76,
+            "end": 400.4,
+            "text": " mode operation is nothing but you are dividing 609 with 10 and the remainder that you get which"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 400.4,
+            "end": 408.71999999999997,
+            "text": " is 9 is your mode okay so this is how you generate a 9 from march 6 as i said before you can use"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 408.71999999999997,
+            "end": 414.08,
+            "text": " different type of hash function i just use this particular hash function okay so here in the hash"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 414.08,
+            "end": 422.64,
+            "text": " map lookup by key is order of one on average similarly insertion and deletion is also order"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 422.64,
+            "end": 429.59999999999997,
+            "text": " of one bigger complexity on average and we'll go into this into detail as well so this is an order"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 430.32,
+            "end": 437.36,
+            "text": " this is an average complexity but on worst case it might be more than order of one here i have"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 437.36,
+            "end": 444.56,
+            "text": " list of classes available in different programming languages to implement hash table in python the"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 444.56,
+            "end": 451.36,
+            "text": " hash table implementation is called dictionary here is a code example in java you have two classes"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 451.36,
+            "end": 457.84000000000003,
+            "text": " hash map and linked hash map and this is how you create hash map and linked hash map if you want to"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 457.84000000000003,
+            "end": 463.2,
+            "text": " look at the differences you can google it i'm not gonna go in detail on that in c++ it is called"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 463.2,
+            "end": 469.92,
+            "text": " std map so now let's implement hash map in python first step of implementing hash table is writing"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 469.92,
+            "end": 474.72,
+            "text": " your hash function so here i have written the same hash function which i showed you in a presentation"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 475.28000000000003,
+            "end": 480.40000000000003,
+            "text": " which will take a key which is a string and it goes through each of the characters"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 481.04,
+            "end": 487.68,
+            "text": " and this or function will just find an ascii value for that character for example we saw"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 488.32000000000005,
+            "end": 501.04,
+            "text": " that m was 109 so if you do odd of m you get 109 right similarly if you do a is 97 so this is giving"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 501.04,
+            "end": 507.12,
+            "text": " you the ascii value of a character so we are going through all these characters in your string"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 507.12,
+            "end": 514.72,
+            "text": " doing a sum and that sum we are dividing by we are doing a mode using 100 so 100 is i am assuming"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 514.72,
+            "end": 520.24,
+            "text": " that let's say 100 is the size of my list right in the presentation i use 10 as a size but here"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 520.24,
+            "end": 527.2,
+            "text": " we are going to use 100 okay so what happens is when you call this function get hash on your key"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 527.2,
+            "end": 535.9200000000001,
+            "text": " which is let's say march 6 you get this type of value okay so you can do different keys and you"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 535.9200000000001,
+            "end": 542.4000000000001,
+            "text": " will get different hash values to implement hash table i'm going to create a class in python now if"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 542.4000000000001,
+            "end": 547.12,
+            "text": " you don't know how to create class in python then you can watch my python tutorials i have"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 547.12,
+            "end": 552.5600000000001,
+            "text": " tutorials on classes list dictionary and so on so i'm assuming you have those concepts clear okay"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 552.56,
+            "end": 560.56,
+            "text": " i created a hash table class where i have this array whose size is 100 and i am initializing"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 561.1199999999999,
+            "end": 566.16,
+            "text": " 100 elements in this array using list comprehension here this is how you do list comprehension"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 566.8,
+            "end": 572.9599999999999,
+            "text": " and the value in each of these elements is none then i have same hash function which i created"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 572.9599999999999,
+            "end": 579.28,
+            "text": " here i i already tested that function so i'm just copy pasted i have copy pasted that function here"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 579.28,
+            "end": 588.88,
+            "text": " okay so let's taste the this class so far so i have this class hash map and the way you can create"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 588.88,
+            "end": 601.04,
+            "text": " an object of a class in python is by doing this now you can do t dot get hash march 6"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 601.04,
+            "end": 610.56,
+            "text": " and see you're getting nine okay so so far this looks good now we want to implement a function"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 610.56,
+            "end": 617.28,
+            "text": " which can add an item into a hash map and get an item from the hash map okay so if you look at our"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 617.28,
+            "end": 625.12,
+            "text": " stock prices example we have day and we have a price you want to add the day and price so it is"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 626.0,
+            "end": 632.0,
+            "text": " like key value pair so you want to add a key value pair all right so for that reason i will"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 632.0,
+            "end": 641.12,
+            "text": " define a function called add so key and value so you want to add a key value pair in your hash map"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 641.12,
+            "end": 650.96,
+            "text": " so first thing you do is you get your hash so self dot get hash will give you for a given key"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 650.96,
+            "end": 656.4000000000001,
+            "text": " it will give you that hash so the the way i intend to use this is i want to say"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 658.72,
+            "end": 669.6800000000001,
+            "text": " add march 6 some value and then later on i want to say t dot get march 6 and it should retrieve"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 669.6800000000001,
+            "end": 675.36,
+            "text": " me the same value which will be 130 so that's what i'm trying to do here so i want to write"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 675.36,
+            "end": 681.6,
+            "text": " add and get function so in add first i retrieved hash so you know for march 6 the hash will be 9"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 682.16,
+            "end": 691.76,
+            "text": " so i get this nine index into my array and then all i do is self dot array h"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 693.28,
+            "end": 700.8000000000001,
+            "text": " is equal to value okay so let's run this by you can do ctrl enter to run this particular thing"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 701.4399999999999,
+            "end": 707.76,
+            "text": " and let's execute this let's execute this okay this function is not defined okay"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 709.12,
+            "end": 715.5999999999999,
+            "text": " so i want to do t dot array and just see what happened to my array so if you look into it"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 716.4799999999999,
+            "end": 722.8,
+            "text": " you see there is 130 value so at the location number nine so if you count this this is ninth"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 722.8,
+            "end": 729.92,
+            "text": " location it inserted value 130 when you now call get function all you are doing is"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 730.56,
+            "end": 740.7199999999999,
+            "text": " okay so get function self and key because for get all you are doing is you are calling it by key"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 740.7199999999999,
+            "end": 750.3199999999999,
+            "text": " and you want to get 130 value so as usual the first step is to get the hash for that key which"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 750.32,
+            "end": 758.88,
+            "text": " is march 6 so this h will be 9 and then you can just return that particular element so return"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 759.6800000000001,
+            "end": 767.2,
+            "text": " self dot ctrl enter this will execute this code again you have to do ctrl enter here"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 768.24,
+            "end": 776.4000000000001,
+            "text": " and then ctrl enter here and now you got your value 130 so you see this is this is now working"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 776.4,
+            "end": 783.28,
+            "text": " now here you are using add and get function wouldn't it be nice if you can do instead of add"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 783.28,
+            "end": 790.9599999999999,
+            "text": " you do something like this you know how we did that with dictionary if i have a way of doing"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 790.9599999999999,
+            "end": 796.0,
+            "text": " something like this which is something you do usually with your dictionary that will be a little"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 796.0,
+            "end": 802.56,
+            "text": " more convenient than calling add and get function so luckily python supports this so these are index"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 802.64,
+            "end": 810.9599999999999,
+            "text": " operators or like item operators which you can override here i have python documentation"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 810.9599999999999,
+            "end": 817.68,
+            "text": " where it shows all the standard operators and here if you look at get item so this particular"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 817.68,
+            "end": 825.68,
+            "text": " function underscore underscore get item will give you this thing and underscore underscore set item"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 826.4,
+            "end": 833.12,
+            "text": " so there is a set item also this one will will give you this functionality"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 833.12,
+            "end": 839.76,
+            "text": " okay so all i am doing is replacing add with set item"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 842.7199999999999,
+            "end": 852.8,
+            "text": " and similarly underscore underscore get item get item underscore underscore so ctrl enter execute"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 852.8,
+            "end": 859.52,
+            "text": " it and now when i call this this guy here will call set item function so ctrl enter"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 860.4,
+            "end": 865.52,
+            "text": " so it works and ctrl enter so see now this is pretty good so now let me add a bunch of"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 865.52,
+            "end": 874.3199999999999,
+            "text": " values so march 7 so march 1st is let's say whatever okay i'm just adding bunch of values here"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 874.96,
+            "end": 875.84,
+            "text": " um"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 877.84,
+            "end": 887.0400000000001,
+            "text": " let's say december 17 and so on and once i do that i want to look at the status of my"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 888.0,
+            "end": 895.12,
+            "text": " array so t dot array is this you see march 6 got stored at this location"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 896.0,
+            "end": 905.84,
+            "text": " uh let me just store something else 27 so 20 which was march 1 got stored here see so hash"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 905.84,
+            "end": 911.76,
+            "text": " function gives you these indexes and remaining values are none but they got stored at different"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 911.76,
+            "end": 919.2,
+            "text": " locations here and when you call any of these values you get that back see march 1 is this"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 919.76,
+            "end": 926.32,
+            "text": " 17 is okay so there is no march 17 good so it it returned me none see when you do ctrl enter"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 926.32,
+            "end": 934.1600000000001,
+            "text": " i don't get anything but if i do december 17 i get 27 back so by writing this class what we did is we"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 934.1600000000001,
+            "end": 938.6400000000001,
+            "text": " actually implemented a dictionary usually when you are doing programming you will be using"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 938.6400000000001,
+            "end": 942.88,
+            "text": " dictionary you don't have to define these classes but by writing this class you get"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 943.6,
+            "end": 950.0,
+            "text": " understanding of how dictionary works internally and you get a better idea on how hash table"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 950.64,
+            "end": 958.16,
+            "text": " works as a data structure you can also define a delete item function so here you can have"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 958.16,
+            "end": 965.68,
+            "text": " underscore underscore let's see what is that function so delete item yeah this function see"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 965.68,
+            "end": 972.0,
+            "text": " delete item so these are all standard python operators so i'm going to implement delete item"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 972.0,
+            "end": 979.84,
+            "text": " function and i'm going to say okay delete an element with this particular key and first thing"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 979.84,
+            "end": 992.4,
+            "text": " you do is get the hash for that key and in your array which is this you set that particular element"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 992.4,
+            "end": 1001.04,
+            "text": " to be none so ctrl enter so that will execute this ctrl enter again so i set all these values"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 1001.04,
+            "end": 1008.0799999999999,
+            "text": " here t dot array so i see all these values are set see location number nine is 130 now"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 1009.12,
+            "end": 1021.12,
+            "text": " let me delete that so i can say delete t march six so what this should do is 130 value which"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 1021.12,
+            "end": 1025.76,
+            "text": " is stored at location number nine it should delete me means it should replace that with none okay so"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 1025.76,
+            "end": 1031.68,
+            "text": " let's see if it is doing that so ctrl enter and then ctrl enter again so you see that value is"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 1031.68,
+            "end": 1040.32,
+            "text": " gone now it's none okay great so we just implemented hash table using python now this is not handling"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 1040.32,
+            "end": 1047.2,
+            "text": " collisions collisions is a very important concept that you need to know when you are working with"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 1047.2,
+            "end": 1053.36,
+            "text": " hash hash table and that is something we are going to cover in the next video so make sure you watch"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 1053.36,
+            "end": 1059.84,
+            "text": " part two of this video if you like this give it a thumbs up but yeah this class is not handling"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 1059.84,
+            "end": 1065.28,
+            "text": " collisions collisions we are going to handle in the next video and in the next video at the end"
+        },
+        {
+            "number": "05",
+            "title": "Hash Table",
+            "start": 1065.28,
+            "end": 1080.8799999999999,
+            "text": " we will have a lot of interesting exercises for you as well thank you"
+        }
+    ],
+    "text": " We are going to cover hash table in two videos. In the first video which is this video we will be looking at what is hash table, the different big O complexities and we will implement hash table in python. In the second video we will look at how to handle collisions using chaining and linear probem and we'll do the implementation of those two different approaches. At the end of the second video we will also have an interesting exercise for you so make sure you watch both the videos and most importantly you do exercises at the end of video number two. Let's say you have stock prices data coming into this csv file and here you have a date and the price of the stock on a given day. You want to write a program which can give you the price based on a day. Now one way you can implement this is by writing this program. I have launched my jupyter notebook and here I am reading the file and going through the lines one by one splitting them by comma and then storing day and price into an array. So when I print the array it looks something like this. It is a two-dimensional array or a list where each of the element is another list where the zeroth element in that sub list is the day and the first element is the price. Now if you want to know what was the price on let's say march 9 then you can write a simple for loop saying for element in stock prices if element zero is equal to march 9 then you have found your element so print element one. So this program tells you that on march 9 the price was 302. While using a list works here but it is not very efficient because imagine if your file size is let's say million records and the date that you are looking at is towards the end then you have to run those many iterations. So the complexity of this program is order of n to find a price based on a day it is order of n complexity. In python there is dictionary which can do the same thing in order of one which is a constant time operation and let me show you how you can do that. So here I'm going to copy the same code and one change I'm making is replacing list with a dictionary. So my stock price is a dictionary now and if it is a dictionary you know you can add a key by using this index operator you can just say that thing is equal to price okay and when you print the dictionary it looks something like this where each of the days are key and then you have value as a price so now when you want to find a price on march 9 it is very simple you do this and it immediately gives you the price so you can compare array and a dictionary here and you can see that in this particular case using dictionary makes more sense because this operation is order of one now we are going to look into internal implementation of a dictionary so dictionary implements hash table so hash table is the underlying data structure and we will see how you can get order of one complexity for this search operation when you store your data as two-dimensional list in the memory it was stored something like this where the first element is your day then the second element is your price and so on okay so these are like contiguous memory locations on your ram when you use dictionary on the other hand the way it will store this thing in ram is first let's say it will allocate a list of some size let's say a size of 10 and then it takes march 6 first somehow it will map march 6 to a specific element in the list and to get the index of the element in that particular list you use hash function and we will see what this hash function is later on but all the hash function is doing is converting your string key into an index into an array similarly you can apply hash function for all other keys find out an index into an array and store those elements at that index so it is that simple okay so if you think about it if you have an array usually you use integer index correct so let's say this is my array my integer index is zero two and so on in hash map all you have is a string index so for example it's ultimately the effect that you're getting is you can use string index in your hash map or hash table by the way people sometimes people call it hash map hash table they all are same okay hash table hash map are internal data structure and dictionary is a python specific implementation of hash table so there the question arises is how did you get number nine from march 6 so we use hash function so what is this hash function there are different ways of implementing hash function i am going to show you one way which is using ASCII numbers so i will take each of these letters in this key so you can see march 6 including the space by the way for each of these letter i will find out the ASCII value so here in the ASCII table you can see that the value of m here is 109 similarly a here is 97 i added all this value into a sum and since the size of my array is 10 if you want to get an index between 0 and 9 you all know from the mathematics that you can do mode operation mode operation is nothing but you are dividing 609 with 10 and the remainder that you get which is 9 is your mode okay so this is how you generate a 9 from march 6 as i said before you can use different type of hash function i just use this particular hash function okay so here in the hash map lookup by key is order of one on average similarly insertion and deletion is also order of one bigger complexity on average and we'll go into this into detail as well so this is an order this is an average complexity but on worst case it might be more than order of one here i have list of classes available in different programming languages to implement hash table in python the hash table implementation is called dictionary here is a code example in java you have two classes hash map and linked hash map and this is how you create hash map and linked hash map if you want to look at the differences you can google it i'm not gonna go in detail on that in c++ it is called std map so now let's implement hash map in python first step of implementing hash table is writing your hash function so here i have written the same hash function which i showed you in a presentation which will take a key which is a string and it goes through each of the characters and this or function will just find an ascii value for that character for example we saw that m was 109 so if you do odd of m you get 109 right similarly if you do a is 97 so this is giving you the ascii value of a character so we are going through all these characters in your string doing a sum and that sum we are dividing by we are doing a mode using 100 so 100 is i am assuming that let's say 100 is the size of my list right in the presentation i use 10 as a size but here we are going to use 100 okay so what happens is when you call this function get hash on your key which is let's say march 6 you get this type of value okay so you can do different keys and you will get different hash values to implement hash table i'm going to create a class in python now if you don't know how to create class in python then you can watch my python tutorials i have tutorials on classes list dictionary and so on so i'm assuming you have those concepts clear okay i created a hash table class where i have this array whose size is 100 and i am initializing 100 elements in this array using list comprehension here this is how you do list comprehension and the value in each of these elements is none then i have same hash function which i created here i i already tested that function so i'm just copy pasted i have copy pasted that function here okay so let's taste the this class so far so i have this class hash map and the way you can create an object of a class in python is by doing this now you can do t dot get hash march 6 and see you're getting nine okay so so far this looks good now we want to implement a function which can add an item into a hash map and get an item from the hash map okay so if you look at our stock prices example we have day and we have a price you want to add the day and price so it is like key value pair so you want to add a key value pair all right so for that reason i will define a function called add so key and value so you want to add a key value pair in your hash map so first thing you do is you get your hash so self dot get hash will give you for a given key it will give you that hash so the the way i intend to use this is i want to say add march 6 some value and then later on i want to say t dot get march 6 and it should retrieve me the same value which will be 130 so that's what i'm trying to do here so i want to write add and get function so in add first i retrieved hash so you know for march 6 the hash will be 9 so i get this nine index into my array and then all i do is self dot array h is equal to value okay so let's run this by you can do ctrl enter to run this particular thing and let's execute this let's execute this okay this function is not defined okay so i want to do t dot array and just see what happened to my array so if you look into it you see there is 130 value so at the location number nine so if you count this this is ninth location it inserted value 130 when you now call get function all you are doing is okay so get function self and key because for get all you are doing is you are calling it by key and you want to get 130 value so as usual the first step is to get the hash for that key which is march 6 so this h will be 9 and then you can just return that particular element so return self dot ctrl enter this will execute this code again you have to do ctrl enter here and then ctrl enter here and now you got your value 130 so you see this is this is now working now here you are using add and get function wouldn't it be nice if you can do instead of add you do something like this you know how we did that with dictionary if i have a way of doing something like this which is something you do usually with your dictionary that will be a little more convenient than calling add and get function so luckily python supports this so these are index operators or like item operators which you can override here i have python documentation where it shows all the standard operators and here if you look at get item so this particular function underscore underscore get item will give you this thing and underscore underscore set item so there is a set item also this one will will give you this functionality okay so all i am doing is replacing add with set item and similarly underscore underscore get item get item underscore underscore so ctrl enter execute it and now when i call this this guy here will call set item function so ctrl enter so it works and ctrl enter so see now this is pretty good so now let me add a bunch of values so march 7 so march 1st is let's say whatever okay i'm just adding bunch of values here um let's say december 17 and so on and once i do that i want to look at the status of my array so t dot array is this you see march 6 got stored at this location uh let me just store something else 27 so 20 which was march 1 got stored here see so hash function gives you these indexes and remaining values are none but they got stored at different locations here and when you call any of these values you get that back see march 1 is this 17 is okay so there is no march 17 good so it it returned me none see when you do ctrl enter i don't get anything but if i do december 17 i get 27 back so by writing this class what we did is we actually implemented a dictionary usually when you are doing programming you will be using dictionary you don't have to define these classes but by writing this class you get understanding of how dictionary works internally and you get a better idea on how hash table works as a data structure you can also define a delete item function so here you can have underscore underscore let's see what is that function so delete item yeah this function see delete item so these are all standard python operators so i'm going to implement delete item function and i'm going to say okay delete an element with this particular key and first thing you do is get the hash for that key and in your array which is this you set that particular element to be none so ctrl enter so that will execute this ctrl enter again so i set all these values here t dot array so i see all these values are set see location number nine is 130 now let me delete that so i can say delete t march six so what this should do is 130 value which is stored at location number nine it should delete me means it should replace that with none okay so let's see if it is doing that so ctrl enter and then ctrl enter again so you see that value is gone now it's none okay great so we just implemented hash table using python now this is not handling collisions collisions is a very important concept that you need to know when you are working with hash hash table and that is something we are going to cover in the next video so make sure you watch part two of this video if you like this give it a thumbs up but yeah this class is not handling collisions collisions we are going to handle in the next video and in the next video at the end we will have a lot of interesting exercises for you as well thank you"
+}

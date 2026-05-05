@@ -1,0 +1,7 @@
+So, you're wondering about queues. A queue is a fundamental data structure in computer science, and it's actually something we use in our daily lives too.
+
+A queue is a First-In-First-Out (FIFO) data structure, meaning that the first element added to the queue will be the first one to be removed. Imagine you're at a restaurant and there's a line of people waiting for their food. The person who arrives first gets served first - that's basically what a queue does.
+
+In computer science, queues are used to handle tasks in an orderly fashion. For example, when you send an email, it goes into a queue until it's processed by the server. So, if there are many emails waiting to be sent, they'll be sent one after another, following the order they were received.
+
+So, to answer your question about queues - we're actually covering this in our array tutorials, and it's explained in more detail in video 08 of our series. You can check out that video to learn more about how queues work and when you might use them in programming.

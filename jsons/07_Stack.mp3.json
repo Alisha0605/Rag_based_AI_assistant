@@ -1,0 +1,1139 @@
+{
+    "chunks": [
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 0.0,
+            "end": 3.84,
+            "text": " We will be looking at a very important"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 3.84,
+            "end": 10.879999999999999,
+            "text": " Here is a list of topics as usual we'll go over some theory first then implement stack in python and in the end we have"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 11.280000000000001,
+            "end": 19.36,
+            "text": " Very important exercises for you to solve first. I want to show you a use case where using stack data structure could be beneficial"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 19.92,
+            "end": 24.48,
+            "text": " I'm on this website and on this website I can navigate through"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 25.2,
+            "end": 28.0,
+            "text": " Various pages. Let's say I i'm reading"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 28.72,
+            "end": 30.64,
+            "text": " world news news"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 30.64,
+            "end": 35.28,
+            "text": " Then I want to read news in India then I want to read news in china"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 35.76,
+            "end": 42.16,
+            "text": " Now when I go through all these pages the browser maintains history of it and when I press back button"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 42.56,
+            "end": 46.4,
+            "text": " It will show me the last page that I visited. See I visited india"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 46.96,
+            "end": 51.760000000000005,
+            "text": " Before that I visited the world page and before that I was on a home page"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 51.92,
+            "end": 57.6,
+            "text": " So just imagine if you are a browser developer, how would you manage this history in terms of data structure?"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 57.92,
+            "end": 64.8,
+            "text": " This is a pictorial representation of links that I visited in this order and when I click on back button really i'm"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 65.36,
+            "end": 69.6,
+            "text": " Going to the last page that I visited. Okay, so I am now"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 70.14,
+            "end": 72.14,
+            "text": " traversing these links in a"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 72.16,
+            "end": 78.08,
+            "text": " backward order one option I have is I can use maybe an array to store"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 78.64,
+            "end": 82.08,
+            "text": " All these links and whenever I want to get the last element"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 82.08,
+            "end": 88.88,
+            "text": " I have to go to the end of the array and pop that element out another option is of course you can use linked list"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 89.44,
+            "end": 93.75999999999999,
+            "text": " But the issue with these two data structure is that for example, if you are using linked list"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 94.24,
+            "end": 97.36,
+            "text": " You have to traverse the linked list to go to the end"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 98.0,
+            "end": 104.48,
+            "text": " And that end will give you the last link that you visited. So every time you are doing order of an operation"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 104.88,
+            "end": 107.52,
+            "text": " similarly with the array the problem is"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 107.75999999999999,
+            "end": 113.92,
+            "text": " Are you how to use dynamic array because you can't use static array because it can just keep on growing also with dynamic array"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 114.0,
+            "end": 120.02,
+            "text": " There are issues such as memory relocation and copying the elements etc in this situation"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 120.47999999999999,
+            "end": 123.36,
+            "text": " Imagine you have a data structure like this where"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 124.16,
+            "end": 130.88,
+            "text": " Once you visit a link you keep on pushing the elements to that particular data structure"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 131.76,
+            "end": 132.88,
+            "text": " and then"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 132.88,
+            "end": 135.28,
+            "text": " When user clicks on back button"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 135.92,
+            "end": 142.56,
+            "text": " You retrieve the last element that you pushed. Okay, so there are push operation and the pop operation will"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 143.2,
+            "end": 150.4,
+            "text": " Pop out the last element. So here you are doing last in first out operation"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 150.96,
+            "end": 152.96,
+            "text": " Also known as lifo"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 153.2,
+            "end": 158.56,
+            "text": " And this data structure is called stack. Okay stack is a last in first out"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 159.04,
+            "end": 166.16,
+            "text": " Data structure where you keep on pushing the elements and when you say pop it will pop out the last element that you pushed"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 166.88,
+            "end": 168.88,
+            "text": " if you have a"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 169.2,
+            "end": 174.56,
+            "text": " Stack of dishes in your kitchen, right when you are washing the dishes when you create a stack"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 175.12,
+            "end": 177.12,
+            "text": " when you try to remove the"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 177.92000000000002,
+            "end": 182.72,
+            "text": " Dish from the stack you will be picking up the last dish that you pushed on the stack"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 182.8,
+            "end": 190.88,
+            "text": " Okay, so stack is exactly that data structure pushing and popping element is order of one or a constant time operation"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 191.6,
+            "end": 197.12,
+            "text": " If you want to search an element in the stack by a value it will be order of n"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 197.84,
+            "end": 202.88,
+            "text": " Bigger complexity because you have to go through each of the elements and you have to locate that particular element"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 203.92,
+            "end": 207.92,
+            "text": " Some of the use cases for stack is in any programming language"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 208.32,
+            "end": 212.79999999999998,
+            "text": " Language when you are calling a function and then that function calls some other function"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 213.42,
+            "end": 217.2,
+            "text": " internally compiler will use stack to"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 217.83999999999997,
+            "end": 222.95999999999998,
+            "text": " Push all those functions to maintain the order of those functions basically in any editor"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 223.2,
+            "end": 227.35999999999999,
+            "text": " Let's say you have microsoft paint or word or microsoft excel"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 228.39999999999998,
+            "end": 236.48,
+            "text": " They have this undo functionality. So undo functionality will undo the last operation for that. Also, they use the stack I mentioned"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 237.28,
+            "end": 238.23999999999998,
+            "text": " That"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 238.23999999999998,
+            "end": 244.07999999999998,
+            "text": " Compiler or programming language uses stack in underneath. So here I want to show you one example where"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 244.56,
+            "end": 252.56,
+            "text": " See in this code I am calling this function called insert values an insert value function will eventually call insert at the end"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 252.64,
+            "end": 254.64,
+            "text": " So when I put a breakpoint here"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 254.79999999999998,
+            "end": 257.36,
+            "text": " uh, it will see it will stop here, but"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 258.24,
+            "end": 259.68,
+            "text": " the call"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 259.68,
+            "end": 265.12,
+            "text": " for insert at end came from insert values and insert values came from"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 265.6,
+            "end": 271.04,
+            "text": " This main function. So this particular thing that you're seeing here is called the function stack"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 271.36,
+            "end": 276.8,
+            "text": " Basically function is calling it one by one. You can do f10 or just press this button"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 277.28000000000003,
+            "end": 280.64,
+            "text": " And you will realize that it comes back. See now I have two functions"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 280.72,
+            "end": 284.88,
+            "text": " So it will just go to the last function that you call. So this is the standard"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 285.42,
+            "end": 291.68,
+            "text": " Example of how stack can be used in programming languages to manage the function calls"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 291.84000000000003,
+            "end": 296.40000000000003,
+            "text": " Here is the stack implementation in different programming languages python"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 297.36,
+            "end": 301.54,
+            "text": " In python you can implement stack using list collection dot dq or leaferq"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 302.40000000000003,
+            "end": 306.24,
+            "text": " Java also has multiple classes and c++ has std stack"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 306.40000000000003,
+            "end": 313.76,
+            "text": " Now i'm going to show you how you would manage the browser history back functionality using a list in python"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 314.24,
+            "end": 317.6,
+            "text": " So the python list can be used as a stack"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 318.08000000000004,
+            "end": 323.20000000000005,
+            "text": " Here I have created this list and appended all those web links that I visited"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 323.28000000000003,
+            "end": 325.28000000000003,
+            "text": " Okay, and when you do control enter"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 325.84000000000003,
+            "end": 330.16,
+            "text": " is gonna create the list and append all these links now when you want to"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 331.28000000000003,
+            "end": 335.92,
+            "text": " Get the last thing that you appended you can call pop function"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 336.8,
+            "end": 338.8,
+            "text": " and pop will"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 338.96000000000004,
+            "end": 344.88,
+            "text": " Give you the last link that you visited which was cnn.com slash china and now when I look at s"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 344.88,
+            "end": 352.0,
+            "text": " It will have only three things you see and you can then call pop again"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 353.44,
+            "end": 355.44,
+            "text": " So that gives you india"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 357.6,
+            "end": 360.48,
+            "text": " Pop again, okay world"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 362.32,
+            "end": 364.32,
+            "text": " Then pop again"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 366.08,
+            "end": 372.4,
+            "text": " CNN.com and when you do pop after that it will say that you cannot pop from an empty list"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 373.35999999999996,
+            "end": 375.76,
+            "text": " So the pop operation in stack will"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 376.4,
+            "end": 382.15999999999997,
+            "text": " Pop out the last element it will return the last element. It will remove the element from the list now"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 382.64,
+            "end": 386.96,
+            "text": " If you don't want to remove the element from the list, so let me execute this once again"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 387.03999999999996,
+            "end": 391.28,
+            "text": " Okay, let's say I don't want to remove the element from the list, but I just want to get the element"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 391.59999999999997,
+            "end": 394.0,
+            "text": " so in python, you know that you can use"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 395.12,
+            "end": 399.59999999999997,
+            "text": " Minus index to get the last element. So if when you say minus one"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 400.16,
+            "end": 402.88,
+            "text": " You get china back and your"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 403.6,
+            "end": 408.56,
+            "text": " List is still not changed while you can use list as a stack in python"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 408.64000000000004,
+            "end": 411.84000000000003,
+            "text": " The problem with list is that it is a dynamic array"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 412.0,
+            "end": 418.8,
+            "text": " For example, if you have a list with a capacity of 10, let's say and if you want to insert eleventh element"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 419.58000000000004,
+            "end": 425.92,
+            "text": " Internally since it is a dynamic array what it's gonna do is it now see in this case it doesn't have"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 426.56,
+            "end": 432.0,
+            "text": " The capacity for eleventh element so it will go into some other memory area"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 432.56,
+            "end": 434.8,
+            "text": " It will allocate some extra capacity"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 435.28000000000003,
+            "end": 438.08000000000004,
+            "text": " Usually if your current capacity is 10, it will allocate"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 438.72,
+            "end": 446.0,
+            "text": " The current capacity into two those much additional memory location and then it will copy"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 446.32,
+            "end": 451.46000000000004,
+            "text": " All those 10 elements here and then now it will insert this 139"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 452.09999999999997,
+            "end": 458.09999999999997,
+            "text": " So the problem here is not only it has to allocate new memory"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 458.65999999999997,
+            "end": 460.82,
+            "text": " It needs to copy all existing elements"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 461.06,
+            "end": 466.74,
+            "text": " If you have a million elements, you have to copy all the million elements which might be costly for that reason using list"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 467.46,
+            "end": 473.96,
+            "text": " As a stack in python is not recommended the recommended approach in python is to use collections.dq"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 475.06,
+            "end": 477.06,
+            "text": " Now if you look at collection.dq"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 477.84,
+            "end": 479.84,
+            "text": " documentation it says that"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 479.91999999999996,
+            "end": 484.88,
+            "text": " They are a generalization of stack and queues and they are implemented using doubly linked list"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 484.96,
+            "end": 486.96,
+            "text": " So you don't have to worry about"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 487.28,
+            "end": 491.35999999999996,
+            "text": " The issues that you face with dynamic arrays, okay, it will"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 492.06,
+            "end": 500.4,
+            "text": " Allocate new location as and when needed and you don't have to worry about copying the current elements into the new memory location"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 500.71999999999997,
+            "end": 504.15999999999997,
+            "text": " So let's implement stack using dq now"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 504.88,
+            "end": 508.23999999999995,
+            "text": " First thing you have to do is you have to import"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 508.88,
+            "end": 511.52,
+            "text": " Dq from collections. Okay, so i'm gonna do"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 512.64,
+            "end": 514.08,
+            "text": " from"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 514.08,
+            "end": 516.0,
+            "text": " collections"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 516.0,
+            "end": 518.0,
+            "text": " import"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 518.86,
+            "end": 524.1800000000001,
+            "text": " Dq and then my stack is a dq"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 527.36,
+            "end": 529.76,
+            "text": " Now I want to see what type of"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 530.32,
+            "end": 532.8,
+            "text": " Method this has so when you do dir stack"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 533.52,
+            "end": 538.8,
+            "text": " It will show you all the methods so I see methods such as append append left and so on"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 539.1999999999999,
+            "end": 541.1999999999999,
+            "text": " You can also refer to the documentation"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 541.76,
+            "end": 547.5999999999999,
+            "text": " Okay, so here it says append will add x to the right side of the dq and that's what we want"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 547.68,
+            "end": 550.9599999999999,
+            "text": " We don't want to use any of this left function. Okay, so"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 551.92,
+            "end": 554.7199999999999,
+            "text": " Let's do stack dot append"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 556.8,
+            "end": 558.8,
+            "text": " And in here"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 560.4799999999999,
+            "end": 562.4799999999999,
+            "text": " I want to"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 562.48,
+            "end": 564.48,
+            "text": " Append the link that I visited"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 566.64,
+            "end": 569.84,
+            "text": " Let's see how the stack looks like see stack has this"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 570.5600000000001,
+            "end": 577.12,
+            "text": " Now you can append a few more things. So i'm just going to append this one"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 578.24,
+            "end": 582.96,
+            "text": " And the other two links that I visited while browsing"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 585.84,
+            "end": 588.24,
+            "text": " See it creates a dq like this"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 588.96,
+            "end": 590.48,
+            "text": " and when you do"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 590.48,
+            "end": 592.24,
+            "text": " stack dot pop"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 592.24,
+            "end": 594.24,
+            "text": " it will obviously return you the"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 595.12,
+            "end": 596.5600000000001,
+            "text": " last element"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 596.5600000000001,
+            "end": 599.76,
+            "text": " And not only it returns the last element it will remove it. So now"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 600.48,
+            "end": 606.8,
+            "text": " Uh cnn.com slash china is not in my stack anymore. Now here I created a stack class"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 607.2,
+            "end": 612.64,
+            "text": " Just for fun using dq you can use dq as it is for a stack class"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 613.04,
+            "end": 619.6800000000001,
+            "text": " But I want to follow the proper stack prototype and use the functions such as push pop"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 620.3199999999999,
+            "end": 625.28,
+            "text": " Peak etc. That's why I created this class. It looks pretty simple internally"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 625.3599999999999,
+            "end": 632.0799999999999,
+            "text": " I have a container which is nothing but an object of dq class when you do push I am doing append to the push"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 632.7199999999999,
+            "end": 636.16,
+            "text": " All right, so you can look at all these methods. These are like very very simple methods"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 636.9599999999999,
+            "end": 640.3199999999999,
+            "text": " This is my python implementation of stack class and now"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 640.88,
+            "end": 646.8,
+            "text": " I am going to try a few things with this stack class right? So I pushed five element five here"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 647.76,
+            "end": 649.92,
+            "text": " And then I'm gonna call"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 650.8,
+            "end": 658.16,
+            "text": " S dot peak so s dot peak will return five but it will not remove five from my stack"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 658.4,
+            "end": 664.4,
+            "text": " Okay, so I still have value five. So if I call you call s dot peak once again"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 665.1999999999999,
+            "end": 667.1999999999999,
+            "text": " It will still return me"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 667.92,
+            "end": 669.92,
+            "text": " five if I do s dot"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 670.56,
+            "end": 674.3199999999999,
+            "text": " Pop it will return five, but it will remove five as well"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 674.48,
+            "end": 677.36,
+            "text": " So when I now do s dot pop again"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 679.7600000000001,
+            "end": 687.5200000000001,
+            "text": " So it will say pop from an empty dq at this point when I call s dot is empty method it will tell me"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 688.1600000000001,
+            "end": 690.1600000000001,
+            "text": " the stack is"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 691.2800000000001,
+            "end": 697.36,
+            "text": " The stack is empty you can also do s dot push couple of values so"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 698.8800000000001,
+            "end": 700.32,
+            "text": " I'm gonna"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 700.32,
+            "end": 702.72,
+            "text": " Push let's say three values. Okay"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 703.6,
+            "end": 708.4,
+            "text": " And when you do s dot size, it will return me the size of the stack"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 710.24,
+            "end": 715.36,
+            "text": " That's all I had for this tutorial now the most interesting part of this tutorial which is an exercise"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 715.36,
+            "end": 717.36,
+            "text": " So I have these exercises for you"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 717.9200000000001,
+            "end": 724.88,
+            "text": " I have a solution link, but you're not going to click on that link until you solve this exercise on your own without"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 725.6,
+            "end": 730.0,
+            "text": " Solving the thing on your own if you click on the solution link it is going to download"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 730.16,
+            "end": 732.16,
+            "text": " Covid 19 virus on your computer"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 732.24,
+            "end": 738.48,
+            "text": " Okay, so be very careful. I have that automation in place. So you try things out on your own first"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 739.12,
+            "end": 742.16,
+            "text": " Then only you look at the solution for the exercises"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 742.32,
+            "end": 749.28,
+            "text": " You will be using this particular stack class that we did in our tutorial and I am going to post a link of"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 749.76,
+            "end": 751.76,
+            "text": " this tutorial this notebook"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 752.24,
+            "end": 757.68,
+            "text": " As well as the the exercise description etc in the video description"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 757.8399999999999,
+            "end": 760.3399999999999,
+            "text": " So make sure you check the video description"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 761.04,
+            "end": 763.68,
+            "text": " work on the exercise also watch my"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 764.3199999999999,
+            "end": 771.1999999999999,
+            "text": " Rest of the data structure tutorials data structures as I have said before are very important in programming interviews"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 771.76,
+            "end": 774.16,
+            "text": " Even if you want to become data scientists, etc"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 774.7199999999999,
+            "end": 779.04,
+            "text": " Having good knowledge of data structure is very very important. All right"
+        },
+        {
+            "number": "07",
+            "title": "Stack",
+            "start": 779.52,
+            "end": 784.3399999999999,
+            "text": " Thank you very much for watching. If you like this video give it a thumbs up share it with your friends"
+        }
+    ],
+    "text": " We will be looking at a very important Here is a list of topics as usual we'll go over some theory first then implement stack in python and in the end we have Very important exercises for you to solve first. I want to show you a use case where using stack data structure could be beneficial I'm on this website and on this website I can navigate through Various pages. Let's say I i'm reading world news news Then I want to read news in India then I want to read news in china Now when I go through all these pages the browser maintains history of it and when I press back button It will show me the last page that I visited. See I visited india Before that I visited the world page and before that I was on a home page So just imagine if you are a browser developer, how would you manage this history in terms of data structure? This is a pictorial representation of links that I visited in this order and when I click on back button really i'm Going to the last page that I visited. Okay, so I am now traversing these links in a backward order one option I have is I can use maybe an array to store All these links and whenever I want to get the last element I have to go to the end of the array and pop that element out another option is of course you can use linked list But the issue with these two data structure is that for example, if you are using linked list You have to traverse the linked list to go to the end And that end will give you the last link that you visited. So every time you are doing order of an operation similarly with the array the problem is Are you how to use dynamic array because you can't use static array because it can just keep on growing also with dynamic array There are issues such as memory relocation and copying the elements etc in this situation Imagine you have a data structure like this where Once you visit a link you keep on pushing the elements to that particular data structure and then When user clicks on back button You retrieve the last element that you pushed. Okay, so there are push operation and the pop operation will Pop out the last element. So here you are doing last in first out operation Also known as lifo And this data structure is called stack. Okay stack is a last in first out Data structure where you keep on pushing the elements and when you say pop it will pop out the last element that you pushed if you have a Stack of dishes in your kitchen, right when you are washing the dishes when you create a stack when you try to remove the Dish from the stack you will be picking up the last dish that you pushed on the stack Okay, so stack is exactly that data structure pushing and popping element is order of one or a constant time operation If you want to search an element in the stack by a value it will be order of n Bigger complexity because you have to go through each of the elements and you have to locate that particular element Some of the use cases for stack is in any programming language Language when you are calling a function and then that function calls some other function internally compiler will use stack to Push all those functions to maintain the order of those functions basically in any editor Let's say you have microsoft paint or word or microsoft excel They have this undo functionality. So undo functionality will undo the last operation for that. Also, they use the stack I mentioned That Compiler or programming language uses stack in underneath. So here I want to show you one example where See in this code I am calling this function called insert values an insert value function will eventually call insert at the end So when I put a breakpoint here uh, it will see it will stop here, but the call for insert at end came from insert values and insert values came from This main function. So this particular thing that you're seeing here is called the function stack Basically function is calling it one by one. You can do f10 or just press this button And you will realize that it comes back. See now I have two functions So it will just go to the last function that you call. So this is the standard Example of how stack can be used in programming languages to manage the function calls Here is the stack implementation in different programming languages python In python you can implement stack using list collection dot dq or leaferq Java also has multiple classes and c++ has std stack Now i'm going to show you how you would manage the browser history back functionality using a list in python So the python list can be used as a stack Here I have created this list and appended all those web links that I visited Okay, and when you do control enter is gonna create the list and append all these links now when you want to Get the last thing that you appended you can call pop function and pop will Give you the last link that you visited which was cnn.com slash china and now when I look at s It will have only three things you see and you can then call pop again So that gives you india Pop again, okay world Then pop again CNN.com and when you do pop after that it will say that you cannot pop from an empty list So the pop operation in stack will Pop out the last element it will return the last element. It will remove the element from the list now If you don't want to remove the element from the list, so let me execute this once again Okay, let's say I don't want to remove the element from the list, but I just want to get the element so in python, you know that you can use Minus index to get the last element. So if when you say minus one You get china back and your List is still not changed while you can use list as a stack in python The problem with list is that it is a dynamic array For example, if you have a list with a capacity of 10, let's say and if you want to insert eleventh element Internally since it is a dynamic array what it's gonna do is it now see in this case it doesn't have The capacity for eleventh element so it will go into some other memory area It will allocate some extra capacity Usually if your current capacity is 10, it will allocate The current capacity into two those much additional memory location and then it will copy All those 10 elements here and then now it will insert this 139 So the problem here is not only it has to allocate new memory It needs to copy all existing elements If you have a million elements, you have to copy all the million elements which might be costly for that reason using list As a stack in python is not recommended the recommended approach in python is to use collections.dq Now if you look at collection.dq documentation it says that They are a generalization of stack and queues and they are implemented using doubly linked list So you don't have to worry about The issues that you face with dynamic arrays, okay, it will Allocate new location as and when needed and you don't have to worry about copying the current elements into the new memory location So let's implement stack using dq now First thing you have to do is you have to import Dq from collections. Okay, so i'm gonna do from collections import Dq and then my stack is a dq Now I want to see what type of Method this has so when you do dir stack It will show you all the methods so I see methods such as append append left and so on You can also refer to the documentation Okay, so here it says append will add x to the right side of the dq and that's what we want We don't want to use any of this left function. Okay, so Let's do stack dot append And in here I want to Append the link that I visited Let's see how the stack looks like see stack has this Now you can append a few more things. So i'm just going to append this one And the other two links that I visited while browsing See it creates a dq like this and when you do stack dot pop it will obviously return you the last element And not only it returns the last element it will remove it. So now Uh cnn.com slash china is not in my stack anymore. Now here I created a stack class Just for fun using dq you can use dq as it is for a stack class But I want to follow the proper stack prototype and use the functions such as push pop Peak etc. That's why I created this class. It looks pretty simple internally I have a container which is nothing but an object of dq class when you do push I am doing append to the push All right, so you can look at all these methods. These are like very very simple methods This is my python implementation of stack class and now I am going to try a few things with this stack class right? So I pushed five element five here And then I'm gonna call S dot peak so s dot peak will return five but it will not remove five from my stack Okay, so I still have value five. So if I call you call s dot peak once again It will still return me five if I do s dot Pop it will return five, but it will remove five as well So when I now do s dot pop again So it will say pop from an empty dq at this point when I call s dot is empty method it will tell me the stack is The stack is empty you can also do s dot push couple of values so I'm gonna Push let's say three values. Okay And when you do s dot size, it will return me the size of the stack That's all I had for this tutorial now the most interesting part of this tutorial which is an exercise So I have these exercises for you I have a solution link, but you're not going to click on that link until you solve this exercise on your own without Solving the thing on your own if you click on the solution link it is going to download Covid 19 virus on your computer Okay, so be very careful. I have that automation in place. So you try things out on your own first Then only you look at the solution for the exercises You will be using this particular stack class that we did in our tutorial and I am going to post a link of this tutorial this notebook As well as the the exercise description etc in the video description So make sure you check the video description work on the exercise also watch my Rest of the data structure tutorials data structures as I have said before are very important in programming interviews Even if you want to become data scientists, etc Having good knowledge of data structure is very very important. All right Thank you very much for watching. If you like this video give it a thumbs up share it with your friends"
+}

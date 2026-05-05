@@ -1,0 +1,1013 @@
+{
+    "chunks": [
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 0.0,
+            "end": 4.6000000000000005,
+            "text": " Arrays are most commonly used data structure in any programming language"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 4.6000000000000005,
+            "end": 9.36,
+            "text": " and that's what we'll be covering today. Here is a list of topics so feel free to"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 9.36,
+            "end": 14.46,
+            "text": " skip ahead. In the end I have an interesting exercise for you so watch"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 14.46,
+            "end": 20.28,
+            "text": " till the end. Let's say you are writing code for storing Apple stock price for"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 20.28,
+            "end": 24.86,
+            "text": " five days and you want to answer questions such as what was the price on"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 24.86,
+            "end": 30.619999999999997,
+            "text": " day one day two etc. For this kind of problem you can use array. I'm going to"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 30.619999999999997,
+            "end": 35.86,
+            "text": " use Python throughout the presentation but arrays are a data structure which"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 35.86,
+            "end": 40.519999999999996,
+            "text": " are available in other languages as well but for the code snippet I'm gonna use"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 40.519999999999996,
+            "end": 45.620000000000005,
+            "text": " Python so using Python you can store Apple stock prices and to retrieve the"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 45.620000000000005,
+            "end": 51.78,
+            "text": " price for a given day you can use the index like this. Now the index for array"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 51.78,
+            "end": 56.52,
+            "text": " in most of the languages start with zero hence if you want to retrieve a"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 56.52,
+            "end": 62.54,
+            "text": " price of day one you use stock price is zero similarly for day three you will"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 62.54,
+            "end": 68.12,
+            "text": " use stock price of two. When you look at the internal memory presentation it will"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 68.12,
+            "end": 74.1,
+            "text": " look something like this. When I say memory I am referring to a RAM when"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 74.1,
+            "end": 79.14,
+            "text": " you are running your code the code is run by CPU on your computer but it is"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 79.14,
+            "end": 86.62,
+            "text": " using RAM or a random access memory to store all the variables in data. Stock"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 86.62,
+            "end": 92.1,
+            "text": " prices in my Python program is a variable which it will store on these"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 92.1,
+            "end": 97.26,
+            "text": " type of memory locations which have addresses so this hexadecimal number"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 97.26,
+            "end": 106.94,
+            "text": " are the addresses on RAM. Now if you have the ability to open your computer and if"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 106.94,
+            "end": 111.67999999999999,
+            "text": " you look at the RAM and let's say there is some way of visualizing what is"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 111.67999999999999,
+            "end": 118.34,
+            "text": " stored on that RAM then you will notice that the numbers are stored in bits 1s"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 118.34,
+            "end": 124.34,
+            "text": " and 0s so the diagram that I have shown you here is a simple diagram in reality"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 124.34,
+            "end": 131.38,
+            "text": " we convert that number into binary number so 298 is equal to this binary"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 131.38,
+            "end": 136.92,
+            "text": " number you can watch other videos on how to convert a number into binary but"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 136.92,
+            "end": 141.72,
+            "text": " there is some formula that you apply and you get binary number so here each"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 141.72,
+            "end": 148.27999999999997,
+            "text": " single digit is a bit which could be either 0 or 1 and when you have integer"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 148.27999999999997,
+            "end": 154.27999999999997,
+            "text": " number you use 4 bytes to store the number 4 bytes is the capacity of"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 154.27999999999997,
+            "end": 159.72,
+            "text": " integer number in many programming languages hence you store 298 like this"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 159.72,
+            "end": 167.88,
+            "text": " so one byte is 8 bits so you can see that this is 8 this is 8 8 and 8 now you"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 167.88,
+            "end": 175.4,
+            "text": " have 4 bytes these 4 bytes are actually stored on memory location so 298 is"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 175.4,
+            "end": 183.32,
+            "text": " stored like this so in reality the stock prices of apples are stored in a way"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 183.32,
+            "end": 187.8,
+            "text": " that is shown on the right hand side diagram and you know that I just like"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 187.8,
+            "end": 195.4,
+            "text": " 500 is one byte 501 is another byte and so on so 4 bytes for every number but"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 195.4,
+            "end": 199.92000000000002,
+            "text": " just to keep the presentation simple I'm gonna use the diagram on the left hand"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 199.92000000000002,
+            "end": 207.56,
+            "text": " side but just remember internally it is all bits 1s and 0s now let's walk through"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 207.56,
+            "end": 211.62,
+            "text": " some of the scenarios in our program the first question you might ask your"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 211.62,
+            "end": 218.5,
+            "text": " program was what was the price on day 3 for that you can use the index operator"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 218.5,
+            "end": 223.34,
+            "text": " like this where you know the index starts from zero that's why the price on"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 223.34,
+            "end": 231.54000000000002,
+            "text": " day 3 will be stock prices in index operated 2 that will give you 320 so"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 231.54000000000002,
+            "end": 238.62,
+            "text": " let's see how it works under the hood when stock prices is assigned this"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 238.66,
+            "end": 246.86,
+            "text": " memory location it is pointing to this particular memory address okay when you"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 246.86,
+            "end": 256.38,
+            "text": " do index of 2 what it is doing is in that memory address it will add 2 into"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 256.38,
+            "end": 260.86,
+            "text": " size of integer because see size of integer is 4 byte hence the first one"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 260.86,
+            "end": 269.62,
+            "text": " is at 500 and oh 504 okay that is your first I mean I'm starting from from"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 269.62,
+            "end": 273.86,
+            "text": " zeroth element but in reality it's a second element so second element is it"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 273.86,
+            "end": 280.02000000000004,
+            "text": " is at 504th location third element is 508 hence you can use formula like this"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 280.02000000000004,
+            "end": 290.18,
+            "text": " which gives you an address 508 and if you have not watched my big o notation"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 290.18,
+            "end": 295.34000000000003,
+            "text": " tutorial please watch it because throughout the data structure series we"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 295.34000000000003,
+            "end": 300.62,
+            "text": " are going to evaluate big o complexity of our program which tells you how"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 300.62,
+            "end": 306.26,
+            "text": " much time your program is going to take in terms of big o notation and this is"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 306.26,
+            "end": 312.22,
+            "text": " a common question you get during any programming interview so it's better"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 312.22,
+            "end": 319.78000000000003,
+            "text": " that you get your understanding clear on big o notation so here the index lookup"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 320.34,
+            "end": 328.26,
+            "text": " for an array will be order of 1 so the big o complexity of looking at an array"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 328.26,
+            "end": 335.73999999999995,
+            "text": " element by index is order of 1 order of 1 means it is constant time operation the"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 335.73999999999995,
+            "end": 342.94,
+            "text": " second scenario is on what day the price was 301 so here you are not looking by"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 342.94,
+            "end": 348.97999999999996,
+            "text": " index you are looking by value a simple Python program can be running a for loop"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 348.98,
+            "end": 355.22,
+            "text": " on your values and comparing these values one by one when you get 301 you"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 355.22,
+            "end": 361.54,
+            "text": " return that value or print it okay you are doing n number of hydration in this"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 361.54,
+            "end": 367.46000000000004,
+            "text": " loop so let's say if you're looking for 292 element you have to go through all"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 367.46000000000004,
+            "end": 373.34000000000003,
+            "text": " the elements in the list and big o complexity is often looking at worst"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 373.5,
+            "end": 380.06,
+            "text": " case analysis hence the complexity for this program will be order of n which"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 380.06,
+            "end": 386.97999999999996,
+            "text": " means you have to do n number of iteration to find the value in the array"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 386.97999999999996,
+            "end": 392.17999999999995,
+            "text": " third scenario is you want to print simply all the prices or you want to do"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 392.17999999999995,
+            "end": 399.05999999999995,
+            "text": " a traversal in that case you can just go through all the elements in the for loop"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 399.06,
+            "end": 407.58,
+            "text": " and just print them the complexity of this program is also order of n you want"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 407.58,
+            "end": 414.54,
+            "text": " to now insert a price at a given index so what will you do you will use insert"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 414.54,
+            "end": 420.42,
+            "text": " function in Python which takes the index as a first argument the second argument"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 420.42,
+            "end": 424.46,
+            "text": " is the value that you want to insert when you insert the value after"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 424.46,
+            "end": 428.82,
+            "text": " inserting the value of the first location it will shift all the elements"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 428.82,
+            "end": 433.7,
+            "text": " by one position so say 305 it shifted to the next memory address so since you"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 433.7,
+            "end": 439.26,
+            "text": " are doing all these swaps the complexity of this program is order of n because"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 439.26,
+            "end": 443.9,
+            "text": " you have to do n number of swaps deleting element is also similar let's"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 443.9,
+            "end": 450.29999999999995,
+            "text": " say you want to delete 305 the function that you use in Python is dot remove you"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 450.3,
+            "end": 457.38,
+            "text": " supply index as an argument so 305 is one at one index after it removes the"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 457.38,
+            "end": 463.74,
+            "text": " element it has to shift this elements upwards so 320 it will move up and so on"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 463.74,
+            "end": 469.7,
+            "text": " so again the complexity of this program is order of n now in Python the actual"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 469.7,
+            "end": 474.18,
+            "text": " memory presentation is little different because Python uses objects and"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 474.18,
+            "end": 479.14,
+            "text": " references but I'm just giving you a simple presentation so that you"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 479.14,
+            "end": 484.58,
+            "text": " understand the concept behind an array okay in Python the list that we used is"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 484.58,
+            "end": 490.14,
+            "text": " actually a dynamic array arrays are of two type static arrays and dynamic arrays"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 490.14,
+            "end": 496.38,
+            "text": " in Java and C++ they have both static and dynamic arrays so let's say you're"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 496.38,
+            "end": 502.46,
+            "text": " writing a program in Java to store the same stock prices one way you can do it"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 502.46,
+            "end": 508.7,
+            "text": " is by creating an integer integer array of fixed size when you do new int file"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 508.7,
+            "end": 515.02,
+            "text": " it will create an array of fixed size which is 5 here so when you try to"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 515.02,
+            "end": 520.1,
+            "text": " insert an element at the seventh position okay since it is starting from"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 520.1,
+            "end": 527.02,
+            "text": " 0 6 will be a seventh position this will give you an exception your program will"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 527.02,
+            "end": 534.42,
+            "text": " crash it will not allow it because this is a static array in static array when"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 534.42,
+            "end": 540.3399999999999,
+            "text": " the size is fixed you cannot insert elements beyond your size the other type"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 540.3399999999999,
+            "end": 546.2199999999999,
+            "text": " is dynamic array or a list in Java is an example of dynamic array you don't have"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 546.2199999999999,
+            "end": 551.5799999999999,
+            "text": " to specify any size here you can keep on adding elements and it just dynamically"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 551.5799999999999,
+            "end": 556.8,
+            "text": " grows the first one was static array the second one is dynamic array now let's"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 556.8,
+            "end": 562.54,
+            "text": " look at how these static and dynamic array work under the hood static array"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 562.54,
+            "end": 567.9,
+            "text": " is very simple you have fixed size and it will only allocate the memory for"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 567.9,
+            "end": 574.02,
+            "text": " that fixed size okay but for dynamic array when you create your array object"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 574.02,
+            "end": 579.66,
+            "text": " like this it will allocate some initial capacity in the memory okay so let's"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 579.66,
+            "end": 585.2199999999999,
+            "text": " say all these boxes this 10 boxes it allocated it for this stock prices array"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 585.2199999999999,
+            "end": 591.6999999999999,
+            "text": " and the great boxes I have shown at the top and bottom is let's say this is a"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 591.7,
+            "end": 597.58,
+            "text": " continuous memory area and these locations might be used by some other"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 597.58,
+            "end": 602.74,
+            "text": " program or maybe might it might be used by other variables in the same program"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 602.74,
+            "end": 608.4200000000001,
+            "text": " so these gray boxes are not available for use to you when you created this"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 608.4200000000001,
+            "end": 614.38,
+            "text": " array it created initial capacity of 10 and it will see if that capacity is"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 614.38,
+            "end": 618.22,
+            "text": " enough so what happens is when you insert these elements it will keep on"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 618.22,
+            "end": 623.9,
+            "text": " inserting okay so it will insert this six elements fine what happens after you"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 623.9,
+            "end": 628.0600000000001,
+            "text": " insert ten elements so let's check that so let's say you inserted ten elements"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 628.0600000000001,
+            "end": 633.4200000000001,
+            "text": " your capacity is over now you want to insert hundred and thirty nine in that"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 633.4200000000001,
+            "end": 640.22,
+            "text": " case what it will do is it will allocate one new memory area at a different"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 640.22,
+            "end": 646.26,
+            "text": " location so let's say at a different location it will allocate a total"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 646.3,
+            "end": 651.98,
+            "text": " capacity of 30 so 10 was a initial capacity and the new capacity it is"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 651.98,
+            "end": 657.8199999999999,
+            "text": " going to insert will be current capacity which is 10 multiplied by 2 so it will"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 657.8199999999999,
+            "end": 663.06,
+            "text": " give you additional 20 spaces so 10 spaces you already have now you will"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 663.06,
+            "end": 669.84,
+            "text": " have total 30 spaces and then it will copy all these elements to new area so"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 669.84,
+            "end": 674.62,
+            "text": " you see you have to do this copy and then it will insert hundred and thirty"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 674.62,
+            "end": 681.82,
+            "text": " nine when arrays dynamic arrays grow there is an overhead of allocating new"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 681.82,
+            "end": 687.9,
+            "text": " memory and copying all the elements so now let's say you are at 30 capacity if"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 687.9,
+            "end": 693.54,
+            "text": " your 30 capacity is over when you try to insert 31st element it will again"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 693.54,
+            "end": 699.66,
+            "text": " allocate new memory segment somewhere else in the memory area and it will now"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 699.66,
+            "end": 705.2199999999999,
+            "text": " allocate 30 which is a current capacity and then 30 multiplied by 2 which is 60"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 705.2199999999999,
+            "end": 710.18,
+            "text": " so now your new capacity will be 90 this is called geometric progression if you"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 710.18,
+            "end": 714.9,
+            "text": " know about mathematical geometric progression so that's how these arrays"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 714.9,
+            "end": 723.42,
+            "text": " work so that they can handle the load of new insertions arrays can store numbers"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 723.42,
+            "end": 729.06,
+            "text": " they can store text like this they can even store a complex objects the thing"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 729.06,
+            "end": 733.9,
+            "text": " about Python is Python can even store multiple types of element Python can"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 733.9,
+            "end": 740.7399999999999,
+            "text": " store integer and text both in the same array but Java and C++ cannot do it"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 740.7399999999999,
+            "end": 745.9,
+            "text": " there the type is fixed once you say integer you cannot insert string in that"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 745.9,
+            "end": 750.06,
+            "text": " array you can also have two dimensional array three dimensional array okay this"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 750.06,
+            "end": 754.38,
+            "text": " is an example of two dimensional array and if you want to get let's say this 42"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 754.38,
+            "end": 762.46,
+            "text": " element you will do stock prices in bracket one in bracket one again because"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 762.46,
+            "end": 767.82,
+            "text": " this is zero one will give you this sub array and within that sub array now you"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 767.82,
+            "end": 773.18,
+            "text": " have one which is 42 this shows the static and dynamic arrays in different"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 773.18,
+            "end": 778.38,
+            "text": " languages we already covered Python in Java in C++ also there are native arrays"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 778.38,
+            "end": 783.1,
+            "text": " as well as dynamic arrays and those dynamic arrays are called vectors now"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 783.1,
+            "end": 788.22,
+            "text": " comes the most interesting part of this tutorial which is an exercise I have"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 788.22,
+            "end": 792.5,
+            "text": " this exercise link in the video description below so click on that link"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 792.5,
+            "end": 797.58,
+            "text": " it will take you to this page you read about the exercise you try to solve this"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 797.58,
+            "end": 802.7,
+            "text": " on your own and then you can compare your answer with my answer by clicking"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 802.7,
+            "end": 809.74,
+            "text": " on this solution link but do not click on solution link directly a good student"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 809.74,
+            "end": 815.3,
+            "text": " will try to solve the problem on his own first and then looks at the solution"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 815.3,
+            "end": 821.1,
+            "text": " alright you all are very good nice students so please try to solve it on"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 821.1,
+            "end": 827.94,
+            "text": " your own exercise and practicing is the only way to learn programming so by"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 827.94,
+            "end": 831.58,
+            "text": " just watching my video you're not going to become expert okay you have to"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 831.58,
+            "end": 838.3,
+            "text": " practice these so practice this and let me know your answer also comment in the"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 838.3,
+            "end": 843.62,
+            "text": " video description below how you find this tutorial and if you want me to"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 843.62,
+            "end": 848.8599999999999,
+            "text": " make any changes or maybe add more exercises and so on the next tutorial is"
+        },
+        {
+            "number": "03",
+            "title": "Arrays",
+            "start": 848.8599999999999,
+            "end": 855.78,
+            "text": " going to be on linked list so stay tuned and thanks for watching"
+        }
+    ],
+    "text": " Arrays are most commonly used data structure in any programming language and that's what we'll be covering today. Here is a list of topics so feel free to skip ahead. In the end I have an interesting exercise for you so watch till the end. Let's say you are writing code for storing Apple stock price for five days and you want to answer questions such as what was the price on day one day two etc. For this kind of problem you can use array. I'm going to use Python throughout the presentation but arrays are a data structure which are available in other languages as well but for the code snippet I'm gonna use Python so using Python you can store Apple stock prices and to retrieve the price for a given day you can use the index like this. Now the index for array in most of the languages start with zero hence if you want to retrieve a price of day one you use stock price is zero similarly for day three you will use stock price of two. When you look at the internal memory presentation it will look something like this. When I say memory I am referring to a RAM when you are running your code the code is run by CPU on your computer but it is using RAM or a random access memory to store all the variables in data. Stock prices in my Python program is a variable which it will store on these type of memory locations which have addresses so this hexadecimal number are the addresses on RAM. Now if you have the ability to open your computer and if you look at the RAM and let's say there is some way of visualizing what is stored on that RAM then you will notice that the numbers are stored in bits 1s and 0s so the diagram that I have shown you here is a simple diagram in reality we convert that number into binary number so 298 is equal to this binary number you can watch other videos on how to convert a number into binary but there is some formula that you apply and you get binary number so here each single digit is a bit which could be either 0 or 1 and when you have integer number you use 4 bytes to store the number 4 bytes is the capacity of integer number in many programming languages hence you store 298 like this so one byte is 8 bits so you can see that this is 8 this is 8 8 and 8 now you have 4 bytes these 4 bytes are actually stored on memory location so 298 is stored like this so in reality the stock prices of apples are stored in a way that is shown on the right hand side diagram and you know that I just like 500 is one byte 501 is another byte and so on so 4 bytes for every number but just to keep the presentation simple I'm gonna use the diagram on the left hand side but just remember internally it is all bits 1s and 0s now let's walk through some of the scenarios in our program the first question you might ask your program was what was the price on day 3 for that you can use the index operator like this where you know the index starts from zero that's why the price on day 3 will be stock prices in index operated 2 that will give you 320 so let's see how it works under the hood when stock prices is assigned this memory location it is pointing to this particular memory address okay when you do index of 2 what it is doing is in that memory address it will add 2 into size of integer because see size of integer is 4 byte hence the first one is at 500 and oh 504 okay that is your first I mean I'm starting from from zeroth element but in reality it's a second element so second element is it is at 504th location third element is 508 hence you can use formula like this which gives you an address 508 and if you have not watched my big o notation tutorial please watch it because throughout the data structure series we are going to evaluate big o complexity of our program which tells you how much time your program is going to take in terms of big o notation and this is a common question you get during any programming interview so it's better that you get your understanding clear on big o notation so here the index lookup for an array will be order of 1 so the big o complexity of looking at an array element by index is order of 1 order of 1 means it is constant time operation the second scenario is on what day the price was 301 so here you are not looking by index you are looking by value a simple Python program can be running a for loop on your values and comparing these values one by one when you get 301 you return that value or print it okay you are doing n number of hydration in this loop so let's say if you're looking for 292 element you have to go through all the elements in the list and big o complexity is often looking at worst case analysis hence the complexity for this program will be order of n which means you have to do n number of iteration to find the value in the array third scenario is you want to print simply all the prices or you want to do a traversal in that case you can just go through all the elements in the for loop and just print them the complexity of this program is also order of n you want to now insert a price at a given index so what will you do you will use insert function in Python which takes the index as a first argument the second argument is the value that you want to insert when you insert the value after inserting the value of the first location it will shift all the elements by one position so say 305 it shifted to the next memory address so since you are doing all these swaps the complexity of this program is order of n because you have to do n number of swaps deleting element is also similar let's say you want to delete 305 the function that you use in Python is dot remove you supply index as an argument so 305 is one at one index after it removes the element it has to shift this elements upwards so 320 it will move up and so on so again the complexity of this program is order of n now in Python the actual memory presentation is little different because Python uses objects and references but I'm just giving you a simple presentation so that you understand the concept behind an array okay in Python the list that we used is actually a dynamic array arrays are of two type static arrays and dynamic arrays in Java and C++ they have both static and dynamic arrays so let's say you're writing a program in Java to store the same stock prices one way you can do it is by creating an integer integer array of fixed size when you do new int file it will create an array of fixed size which is 5 here so when you try to insert an element at the seventh position okay since it is starting from 0 6 will be a seventh position this will give you an exception your program will crash it will not allow it because this is a static array in static array when the size is fixed you cannot insert elements beyond your size the other type is dynamic array or a list in Java is an example of dynamic array you don't have to specify any size here you can keep on adding elements and it just dynamically grows the first one was static array the second one is dynamic array now let's look at how these static and dynamic array work under the hood static array is very simple you have fixed size and it will only allocate the memory for that fixed size okay but for dynamic array when you create your array object like this it will allocate some initial capacity in the memory okay so let's say all these boxes this 10 boxes it allocated it for this stock prices array and the great boxes I have shown at the top and bottom is let's say this is a continuous memory area and these locations might be used by some other program or maybe might it might be used by other variables in the same program so these gray boxes are not available for use to you when you created this array it created initial capacity of 10 and it will see if that capacity is enough so what happens is when you insert these elements it will keep on inserting okay so it will insert this six elements fine what happens after you insert ten elements so let's check that so let's say you inserted ten elements your capacity is over now you want to insert hundred and thirty nine in that case what it will do is it will allocate one new memory area at a different location so let's say at a different location it will allocate a total capacity of 30 so 10 was a initial capacity and the new capacity it is going to insert will be current capacity which is 10 multiplied by 2 so it will give you additional 20 spaces so 10 spaces you already have now you will have total 30 spaces and then it will copy all these elements to new area so you see you have to do this copy and then it will insert hundred and thirty nine when arrays dynamic arrays grow there is an overhead of allocating new memory and copying all the elements so now let's say you are at 30 capacity if your 30 capacity is over when you try to insert 31st element it will again allocate new memory segment somewhere else in the memory area and it will now allocate 30 which is a current capacity and then 30 multiplied by 2 which is 60 so now your new capacity will be 90 this is called geometric progression if you know about mathematical geometric progression so that's how these arrays work so that they can handle the load of new insertions arrays can store numbers they can store text like this they can even store a complex objects the thing about Python is Python can even store multiple types of element Python can store integer and text both in the same array but Java and C++ cannot do it there the type is fixed once you say integer you cannot insert string in that array you can also have two dimensional array three dimensional array okay this is an example of two dimensional array and if you want to get let's say this 42 element you will do stock prices in bracket one in bracket one again because this is zero one will give you this sub array and within that sub array now you have one which is 42 this shows the static and dynamic arrays in different languages we already covered Python in Java in C++ also there are native arrays as well as dynamic arrays and those dynamic arrays are called vectors now comes the most interesting part of this tutorial which is an exercise I have this exercise link in the video description below so click on that link it will take you to this page you read about the exercise you try to solve this on your own and then you can compare your answer with my answer by clicking on this solution link but do not click on solution link directly a good student will try to solve the problem on his own first and then looks at the solution alright you all are very good nice students so please try to solve it on your own exercise and practicing is the only way to learn programming so by just watching my video you're not going to become expert okay you have to practice these so practice this and let me know your answer also comment in the video description below how you find this tutorial and if you want me to make any changes or maybe add more exercises and so on the next tutorial is going to be on linked list so stay tuned and thanks for watching"
+}

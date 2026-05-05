@@ -1,0 +1,1223 @@
+{
+    "chunks": [
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 0.0,
+            "end": 7.2,
+            "text": " The first thing that you have to make yourself familiar with when you start learning data structures and algorithm is big O notation."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 7.2,
+            "end": 14.4,
+            "text": " I have not seen any programming interview where they don't ask about big O notation, data structures and algorithm."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 14.4,
+            "end": 19.84,
+            "text": " In this video, I'm going to tell you what is big O notation by using few simple examples."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 19.84,
+            "end": 27.04,
+            "text": " Big O notation is used to measure how running time or space requirements for your program grows as the input size grows."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 27.04,
+            "end": 29.84,
+            "text": " In this video, we are only talking about running time."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 29.84,
+            "end": 38.84,
+            "text": " Let's say you have this function foo which takes an array or a list as an input and it does some processing and it returns some output."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 38.84,
+            "end": 42.4,
+            "text": " When the size of array is 100, it runs in point 22 millisecond."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 42.4,
+            "end": 46.28,
+            "text": " When it's 1000, it takes 2.3 milliseconds."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 46.28,
+            "end": 50.56,
+            "text": " So as the size grows, the time also grows."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 50.56,
+            "end": 53.44,
+            "text": " And let's say this is the graph of size versus time."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 53.519999999999996,
+            "end": 56.28,
+            "text": " You can clearly see that it's a linear function."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 56.28,
+            "end": 62.12,
+            "text": " The time that it takes to run this program is linearly proportional to the array size."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 62.12,
+            "end": 67.4,
+            "text": " And any linear function can be represented as a cross and plus B."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 67.4,
+            "end": 77.64,
+            "text": " Now, the reason we are using a mathematical function here to measure the time requirement is because depending upon the computer, this time might be different."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 77.64,
+            "end": 80.6,
+            "text": " I have a fast computer, so let's say it's 2.3 millisecond."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 80.6,
+            "end": 84.11999999999999,
+            "text": " But if you're a slow computer, it might even take five milliseconds."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 84.11999999999999,
+            "end": 89.67999999999999,
+            "text": " So measuring time of the program in absolute terms is not useful."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 89.67999999999999,
+            "end": 93.39999999999999,
+            "text": " It has to be mathematically represented."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 93.39999999999999,
+            "end": 96.96,
+            "text": " And that mathematical representation is big O."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 96.96,
+            "end": 104.67999999999999,
+            "text": " Here, we are not going to say the time is a big O of a cross and plus B, but we are going to apply some rules."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 104.67999999999999,
+            "end": 110.19999999999999,
+            "text": " So the first rule is we are only going to keep the fastest growing term."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 110.2,
+            "end": 112.8,
+            "text": " The B here is constant."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 112.8,
+            "end": 118.88,
+            "text": " So as the size of N grows, let's say N is 100 and A is 2, right?"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 118.88,
+            "end": 119.8,
+            "text": " So it will be 200."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 119.8,
+            "end": 126.48,
+            "text": " But when N becomes million, when you multiply by 2, it becomes like 2 million versus B remains constant."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 126.48,
+            "end": 128.92000000000002,
+            "text": " So the fastest growing term is A cross N."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 128.92000000000002,
+            "end": 130.72,
+            "text": " So we only keep that."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 130.72,
+            "end": 133.36,
+            "text": " The second rule is we drop any constants."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 133.36,
+            "end": 136.36,
+            "text": " So constant is A and we drop it."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 136.4,
+            "end": 139.36,
+            "text": " So what is left is N."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 139.36,
+            "end": 146.28,
+            "text": " And now we say the big O time complexity for this program is order of N."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 146.28,
+            "end": 152.44000000000003,
+            "text": " This is the example of a program whose time complexity is order of N."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 152.44000000000003,
+            "end": 156.4,
+            "text": " Let's say you are squaring the numbers by taking an input list."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 156.4,
+            "end": 158.44000000000003,
+            "text": " So this is the Python program."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 158.44000000000003,
+            "end": 162.72000000000003,
+            "text": " Now, let me clarify this big O notation is used for all programming languages."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 162.72000000000003,
+            "end": 164.52,
+            "text": " It is not specific to Python."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 164.52,
+            "end": 167.48000000000002,
+            "text": " I'm just using Python as an example here."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 167.48000000000002,
+            "end": 170.36,
+            "text": " In this example, you are running N iterations."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 170.36,
+            "end": 173.56,
+            "text": " So right now, my array size is 4."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 173.56,
+            "end": 175.88,
+            "text": " So it did 4 iteration."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 175.88,
+            "end": 181.28,
+            "text": " But let's say if my array size is 4 million, it's going to do 4 million iterations."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 181.28,
+            "end": 189.76000000000002,
+            "text": " And as you know, the time that it takes to execute the program is equally proportional to the number of computation it is doing."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 189.79999999999998,
+            "end": 195.2,
+            "text": " Here, if the size is 4 million, it is going to do 4 million computation in this for loop."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 195.2,
+            "end": 197.84,
+            "text": " Hence, the time will grow linearly."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 197.84,
+            "end": 203.76,
+            "text": " Therefore, the time complexity for this program is order of N."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 203.76,
+            "end": 210.23999999999998,
+            "text": " This is another example where when you increase the size of an input, the time is almost constant."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 210.23999999999998,
+            "end": 212.2,
+            "text": " It changes, but only a little bit."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 212.2,
+            "end": 215.48,
+            "text": " So you see like point 22 and point 23 millisecond."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 215.48,
+            "end": 222.0,
+            "text": " So the graphical representation of the time as the input grows could be this."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 222.0,
+            "end": 224.0,
+            "text": " And it's a constant function."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 224.0,
+            "end": 229.88,
+            "text": " And constant function can be represented by time equal to a where a is the constant."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 229.88,
+            "end": 238.67999999999998,
+            "text": " And when you apply those two rules, what you get is order of one complexity, because the way you can look at a is a cross one."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 238.68,
+            "end": 242.8,
+            "text": " And then by second rule, you can drop that constant, which is a."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 242.8,
+            "end": 245.6,
+            "text": " And what you get is order of one."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 245.6,
+            "end": 250.12,
+            "text": " This is the example of a function whose complexity is order of one."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 250.12,
+            "end": 256.12,
+            "text": " Let's say you are trying to find the P of the first stock in your list."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 256.12,
+            "end": 259.88,
+            "text": " So here I am getting the stock price in a list."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 259.88,
+            "end": 263.0,
+            "text": " I'm getting EPS of different stocks in the list."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 263.0,
+            "end": 268.84,
+            "text": " So these two lists have price and EPS for different stocks."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 268.84,
+            "end": 271.76,
+            "text": " There could be 10 stocks or a million stock."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 271.76,
+            "end": 277.76,
+            "text": " But when you supply an index, it is going to do a constant operation."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 277.76,
+            "end": 280.28,
+            "text": " So it doesn't matter what is the size of price or EPS."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 280.28,
+            "end": 282.2,
+            "text": " It could be 10. It could be a million."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 282.2,
+            "end": 285.24,
+            "text": " The time execution is going to remain constant."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 285.24,
+            "end": 289.36,
+            "text": " Hence, the big O complexity of this program is order of one."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 289.44,
+            "end": 295.04,
+            "text": " This is another program where you're trying to find a duplicate from your list."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 295.04,
+            "end": 302.24,
+            "text": " Here we are running two for loops and you're comparing the numbers in two for loops and trying to find a duplicate."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 302.24,
+            "end": 303.96000000000004,
+            "text": " You might be aware about this program."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 303.96000000000004,
+            "end": 312.24,
+            "text": " The linear equation for the timing of this function as the list grows is a cross n square plus b."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 312.24,
+            "end": 314.12,
+            "text": " This is the standard linear equation."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 315.0,
+            "end": 323.52,
+            "text": " And here when you keep only the fastest growing term, which is a n square and drop the constants such as b and a,"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 323.52,
+            "end": 325.88,
+            "text": " you will get order of n square."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 325.88,
+            "end": 333.96,
+            "text": " Here is another example where in this program, the first block of code is doing n square iteration."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 333.96,
+            "end": 337.4,
+            "text": " The second block is doing n iteration."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 337.4,
+            "end": 344.52,
+            "text": " So to represent the time, you can use this equation a n square plus b n plus c."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 344.52,
+            "end": 347.4,
+            "text": " But in this equation, again, apply those two rules."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 347.4,
+            "end": 357.71999999999997,
+            "text": " Keep the fastest growing term, which is a n square, drop b n b n plus c and then also drop the constant, which is a."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 357.71999999999997,
+            "end": 361.2,
+            "text": " And then you get order of n square complexity."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 361.2,
+            "end": 366.03999999999996,
+            "text": " So sometimes people say the complexity of this program is order of n square plus n."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 366.04,
+            "end": 368.40000000000003,
+            "text": " But no, it is order of n square."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 368.40000000000003,
+            "end": 372.36,
+            "text": " And I will explain you why you apply those two rules."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 372.36,
+            "end": 376.36,
+            "text": " Why do you keep only the fastest growing term?"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 376.36,
+            "end": 380.36,
+            "text": " So let's understand that the reasoning behind these two rules."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 380.36,
+            "end": 387.76,
+            "text": " Let's say you have a function which is something like this, five n square plus three n plus 20."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 387.76,
+            "end": 393.36,
+            "text": " Now, big O is a very rough ballpark estimate."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 393.36,
+            "end": 398.12,
+            "text": " It refers to the value of n, which is very large."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 398.12,
+            "end": 403.16,
+            "text": " I'm not going for any large value here, but let's say even if n value is 1000."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 403.16,
+            "end": 408.16,
+            "text": " In that case, in this equation, the first term will contribute the most."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 408.16,
+            "end": 415.16,
+            "text": " It will be five million, whereas the second and third term will come around 3020."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 415.16,
+            "end": 421.2,
+            "text": " OK, so 3020 is very minor against five million value."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 421.2,
+            "end": 422.40000000000003,
+            "text": " Hence, it can be dropped."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 422.44,
+            "end": 430.91999999999996,
+            "text": " Big O is a simplistic method of saying this is how much my program is going to take."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 430.91999999999996,
+            "end": 436.84,
+            "text": " Hence, it makes sense that you only keep the fastest growing term and drop everything else."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 436.84,
+            "end": 442.88,
+            "text": " Until now, whatever we saw was for running time growth, it is called time complexity."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 442.88,
+            "end": 446.67999999999995,
+            "text": " But the same can be used to measure the space growth."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 446.67999999999995,
+            "end": 448.88,
+            "text": " And that is called space complexity."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 448.88,
+            "end": 452.35999999999996,
+            "text": " Let's look at one more example of binary search."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 452.52000000000004,
+            "end": 458.68,
+            "text": " When you have a sorted list of numbers, if you want to search for a specific number,"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 458.68,
+            "end": 459.64,
+            "text": " how do you do that?"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 459.64,
+            "end": 463.6,
+            "text": " In this example, I have eight numbers I want to search for 68."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 463.6,
+            "end": 471.0,
+            "text": " Simple method is you go through all the numbers one by one and compare again 68 and find the index."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 471.0,
+            "end": 474.12,
+            "text": " This has order of n complexity."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 474.12,
+            "end": 475.8,
+            "text": " This is a very simple example."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 475.8,
+            "end": 477.40000000000003,
+            "text": " So this program will run fast."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 477.40000000000003,
+            "end": 481.76,
+            "text": " But let's say you have billion numbers in your list and you want to find out the index"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 481.76,
+            "end": 482.96,
+            "text": " of a specific number."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 482.96,
+            "end": 488.56,
+            "text": " You don't want to do billion iteration because it might be very time consuming."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 488.56,
+            "end": 491.76,
+            "text": " There is a better way, which is binary search."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 491.76,
+            "end": 497.36,
+            "text": " In this, what you do is you first find the middle element, which is 21."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 497.36,
+            "end": 499.03999999999996,
+            "text": " You compare it against 68."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 499.03999999999996,
+            "end": 501.88,
+            "text": " You find out that 21 is less than 68."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 501.88,
+            "end": 505.88,
+            "text": " Hence, you now discard the array on the left hand side."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 505.88,
+            "end": 508.56,
+            "text": " So number four to 21, you discard it."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 508.96,
+            "end": 513.04,
+            "text": " And now what you have is 34 to 91."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 513.04,
+            "end": 516.96,
+            "text": " In that array also, you find the middle element."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 516.96,
+            "end": 520.8,
+            "text": " So you basically in each iteration, you are dividing the array by two."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 521.92,
+            "end": 524.16,
+            "text": " Here, the middle element is 57."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 524.16,
+            "end": 526.08,
+            "text": " Again, compare it with 68."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 526.08,
+            "end": 528.08,
+            "text": " 57 is less than 68."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 528.08,
+            "end": 532.48,
+            "text": " Hence, you discard the left hand side array, which is 34 and 57."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 533.04,
+            "end": 537.04,
+            "text": " You now have only 68 and 91 in your search space."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 537.76,
+            "end": 539.36,
+            "text": " Again, you divide it by two."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 540.48,
+            "end": 545.8399999999999,
+            "text": " You take the middle element, which is 68 and 68 is the element you were looking for."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 545.8399999999999,
+            "end": 548.88,
+            "text": " So you found your answer in three iteration."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 548.88,
+            "end": 552.0799999999999,
+            "text": " If we had done an iteration, which is a previous approach,"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 552.0799999999999,
+            "end": 556.3199999999999,
+            "text": " we would have taken seven iteration because the element is the seventh number."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 556.3199999999999,
+            "end": 557.76,
+            "text": " Okay, so this is better."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 557.76,
+            "end": 561.68,
+            "text": " If you have big array and if you are doing like K iteration,"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 561.68,
+            "end": 565.8399999999999,
+            "text": " equation on the right hand side shows that for iteration K,"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 565.84,
+            "end": 572.1600000000001,
+            "text": " you have to do N divided by two raised to K operation for K iteration."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 572.8000000000001,
+            "end": 575.36,
+            "text": " Now let's convert this into big O."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 575.36,
+            "end": 581.84,
+            "text": " So we have to do N divided by two raised to K iterations to get the array size to one."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 581.84,
+            "end": 584.88,
+            "text": " One because that is our worst case estimate."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 584.88,
+            "end": 589.2800000000001,
+            "text": " Okay, you might find your answer in lesser first iteration itself."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 589.2800000000001,
+            "end": 592.4000000000001,
+            "text": " If the element you're looking for is exactly in the middle,"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 592.4,
+            "end": 598.24,
+            "text": " but big O notation is used generally to measure performance in worst case scenario."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 598.24,
+            "end": 603.6,
+            "text": " So we always talk about worst case scenario when we are thinking about big O notation here."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 604.72,
+            "end": 610.64,
+            "text": " To reduce the array size to one, you have to do N divided by two raised to K iteration"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 611.1999999999999,
+            "end": 614.3199999999999,
+            "text": " and that you can represent in this equation."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 614.3199999999999,
+            "end": 620.16,
+            "text": " So here two raised to K you can take here and it becomes N is equal to two raised to K."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 620.88,
+            "end": 627.52,
+            "text": " After that, you can apply log to the base two on both sides of your equation."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 627.52,
+            "end": 628.24,
+            "text": " You get this."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 628.88,
+            "end": 635.68,
+            "text": " Now you know that this log this right hand side equation you can represent as K into log two"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 636.4,
+            "end": 637.1999999999999,
+            "text": " base two."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 637.1999999999999,
+            "end": 639.92,
+            "text": " Now log N base N is one."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 639.92,
+            "end": 641.6,
+            "text": " So this part becomes one."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 642.24,
+            "end": 647.76,
+            "text": " Hence my K which is number of iteration that I need is log N."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 647.76,
+            "end": 652.16,
+            "text": " Hence the complexity of binary search is order of log N."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 652.16,
+            "end": 654.8,
+            "text": " Here I had eight elements."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 654.8,
+            "end": 662.96,
+            "text": " So for eight elements, I can apply order of log N equation and it will be eight."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 662.96,
+            "end": 668.8,
+            "text": " You know, it's two raised to three, three comes ahead and log two to the base two becomes one."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 668.8,
+            "end": 671.92,
+            "text": " Hence you find the answer that this is three iteration."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 671.92,
+            "end": 676.4,
+            "text": " When you go to programming interview, often they will ask you a question."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 676.4,
+            "end": 682.4,
+            "text": " And let's say for this binary search problem, let's say you did order of N iteration,"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 682.4,
+            "end": 684.9599999999999,
+            "text": " which was our first primitive approach."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 684.9599999999999,
+            "end": 690.16,
+            "text": " The interviewer will ask you, can you do the same thing with a better performance?"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 690.72,
+            "end": 695.04,
+            "text": " Or they can say, oh, this order of N looks too slow."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 695.04,
+            "end": 697.36,
+            "text": " Can you do it in log N?"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 697.36,
+            "end": 702.72,
+            "text": " Okay, so now during the interview, you need to have the clear understanding of"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 702.72,
+            "end": 707.6800000000001,
+            "text": " what log N means versus what order of N or order of N square means."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 707.6800000000001,
+            "end": 708.48,
+            "text": " That's all I had."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 708.48,
+            "end": 710.0,
+            "text": " Thank you very much for watching."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 710.0,
+            "end": 713.84,
+            "text": " If you have any question, please post a comment below."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 713.84,
+            "end": 717.9200000000001,
+            "text": " I try to answer as many comments as possible."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 717.9200000000001,
+            "end": 721.6800000000001,
+            "text": " Also, data structures and algorithms are very, very important,"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 721.6800000000001,
+            "end": 726.48,
+            "text": " especially in programming interviews and the interviews of data scientists as well."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 726.48,
+            "end": 732.48,
+            "text": " So it's important you get these concepts clear without a good understanding of data structures"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 732.48,
+            "end": 733.52,
+            "text": " and algorithms."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 733.52,
+            "end": 735.9200000000001,
+            "text": " One cannot become a good programmer."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 735.9200000000001,
+            "end": 737.6800000000001,
+            "text": " It's just not possible."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 737.6800000000001,
+            "end": 740.64,
+            "text": " So data structures and algorithms are crucial."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 741.28,
+            "end": 744.0,
+            "text": " No matter what programming languages are you are using,"
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 744.72,
+            "end": 749.12,
+            "text": " I'm going to do a complete data structure series after this video."
+        },
+        {
+            "number": "02",
+            "title": "Big O notation",
+            "start": 749.12,
+            "end": 760.64,
+            "text": " So please stay tuned."
+        }
+    ],
+    "text": " The first thing that you have to make yourself familiar with when you start learning data structures and algorithm is big O notation. I have not seen any programming interview where they don't ask about big O notation, data structures and algorithm. In this video, I'm going to tell you what is big O notation by using few simple examples. Big O notation is used to measure how running time or space requirements for your program grows as the input size grows. In this video, we are only talking about running time. Let's say you have this function foo which takes an array or a list as an input and it does some processing and it returns some output. When the size of array is 100, it runs in point 22 millisecond. When it's 1000, it takes 2.3 milliseconds. So as the size grows, the time also grows. And let's say this is the graph of size versus time. You can clearly see that it's a linear function. The time that it takes to run this program is linearly proportional to the array size. And any linear function can be represented as a cross and plus B. Now, the reason we are using a mathematical function here to measure the time requirement is because depending upon the computer, this time might be different. I have a fast computer, so let's say it's 2.3 millisecond. But if you're a slow computer, it might even take five milliseconds. So measuring time of the program in absolute terms is not useful. It has to be mathematically represented. And that mathematical representation is big O. Here, we are not going to say the time is a big O of a cross and plus B, but we are going to apply some rules. So the first rule is we are only going to keep the fastest growing term. The B here is constant. So as the size of N grows, let's say N is 100 and A is 2, right? So it will be 200. But when N becomes million, when you multiply by 2, it becomes like 2 million versus B remains constant. So the fastest growing term is A cross N. So we only keep that. The second rule is we drop any constants. So constant is A and we drop it. So what is left is N. And now we say the big O time complexity for this program is order of N. This is the example of a program whose time complexity is order of N. Let's say you are squaring the numbers by taking an input list. So this is the Python program. Now, let me clarify this big O notation is used for all programming languages. It is not specific to Python. I'm just using Python as an example here. In this example, you are running N iterations. So right now, my array size is 4. So it did 4 iteration. But let's say if my array size is 4 million, it's going to do 4 million iterations. And as you know, the time that it takes to execute the program is equally proportional to the number of computation it is doing. Here, if the size is 4 million, it is going to do 4 million computation in this for loop. Hence, the time will grow linearly. Therefore, the time complexity for this program is order of N. This is another example where when you increase the size of an input, the time is almost constant. It changes, but only a little bit. So you see like point 22 and point 23 millisecond. So the graphical representation of the time as the input grows could be this. And it's a constant function. And constant function can be represented by time equal to a where a is the constant. And when you apply those two rules, what you get is order of one complexity, because the way you can look at a is a cross one. And then by second rule, you can drop that constant, which is a. And what you get is order of one. This is the example of a function whose complexity is order of one. Let's say you are trying to find the P of the first stock in your list. So here I am getting the stock price in a list. I'm getting EPS of different stocks in the list. So these two lists have price and EPS for different stocks. There could be 10 stocks or a million stock. But when you supply an index, it is going to do a constant operation. So it doesn't matter what is the size of price or EPS. It could be 10. It could be a million. The time execution is going to remain constant. Hence, the big O complexity of this program is order of one. This is another program where you're trying to find a duplicate from your list. Here we are running two for loops and you're comparing the numbers in two for loops and trying to find a duplicate. You might be aware about this program. The linear equation for the timing of this function as the list grows is a cross n square plus b. This is the standard linear equation. And here when you keep only the fastest growing term, which is a n square and drop the constants such as b and a, you will get order of n square. Here is another example where in this program, the first block of code is doing n square iteration. The second block is doing n iteration. So to represent the time, you can use this equation a n square plus b n plus c. But in this equation, again, apply those two rules. Keep the fastest growing term, which is a n square, drop b n b n plus c and then also drop the constant, which is a. And then you get order of n square complexity. So sometimes people say the complexity of this program is order of n square plus n. But no, it is order of n square. And I will explain you why you apply those two rules. Why do you keep only the fastest growing term? So let's understand that the reasoning behind these two rules. Let's say you have a function which is something like this, five n square plus three n plus 20. Now, big O is a very rough ballpark estimate. It refers to the value of n, which is very large. I'm not going for any large value here, but let's say even if n value is 1000. In that case, in this equation, the first term will contribute the most. It will be five million, whereas the second and third term will come around 3020. OK, so 3020 is very minor against five million value. Hence, it can be dropped. Big O is a simplistic method of saying this is how much my program is going to take. Hence, it makes sense that you only keep the fastest growing term and drop everything else. Until now, whatever we saw was for running time growth, it is called time complexity. But the same can be used to measure the space growth. And that is called space complexity. Let's look at one more example of binary search. When you have a sorted list of numbers, if you want to search for a specific number, how do you do that? In this example, I have eight numbers I want to search for 68. Simple method is you go through all the numbers one by one and compare again 68 and find the index. This has order of n complexity. This is a very simple example. So this program will run fast. But let's say you have billion numbers in your list and you want to find out the index of a specific number. You don't want to do billion iteration because it might be very time consuming. There is a better way, which is binary search. In this, what you do is you first find the middle element, which is 21. You compare it against 68. You find out that 21 is less than 68. Hence, you now discard the array on the left hand side. So number four to 21, you discard it. And now what you have is 34 to 91. In that array also, you find the middle element. So you basically in each iteration, you are dividing the array by two. Here, the middle element is 57. Again, compare it with 68. 57 is less than 68. Hence, you discard the left hand side array, which is 34 and 57. You now have only 68 and 91 in your search space. Again, you divide it by two. You take the middle element, which is 68 and 68 is the element you were looking for. So you found your answer in three iteration. If we had done an iteration, which is a previous approach, we would have taken seven iteration because the element is the seventh number. Okay, so this is better. If you have big array and if you are doing like K iteration, equation on the right hand side shows that for iteration K, you have to do N divided by two raised to K operation for K iteration. Now let's convert this into big O. So we have to do N divided by two raised to K iterations to get the array size to one. One because that is our worst case estimate. Okay, you might find your answer in lesser first iteration itself. If the element you're looking for is exactly in the middle, but big O notation is used generally to measure performance in worst case scenario. So we always talk about worst case scenario when we are thinking about big O notation here. To reduce the array size to one, you have to do N divided by two raised to K iteration and that you can represent in this equation. So here two raised to K you can take here and it becomes N is equal to two raised to K. After that, you can apply log to the base two on both sides of your equation. You get this. Now you know that this log this right hand side equation you can represent as K into log two base two. Now log N base N is one. So this part becomes one. Hence my K which is number of iteration that I need is log N. Hence the complexity of binary search is order of log N. Here I had eight elements. So for eight elements, I can apply order of log N equation and it will be eight. You know, it's two raised to three, three comes ahead and log two to the base two becomes one. Hence you find the answer that this is three iteration. When you go to programming interview, often they will ask you a question. And let's say for this binary search problem, let's say you did order of N iteration, which was our first primitive approach. The interviewer will ask you, can you do the same thing with a better performance? Or they can say, oh, this order of N looks too slow. Can you do it in log N? Okay, so now during the interview, you need to have the clear understanding of what log N means versus what order of N or order of N square means. That's all I had. Thank you very much for watching. If you have any question, please post a comment below. I try to answer as many comments as possible. Also, data structures and algorithms are very, very important, especially in programming interviews and the interviews of data scientists as well. So it's important you get these concepts clear without a good understanding of data structures and algorithms. One cannot become a good programmer. It's just not possible. So data structures and algorithms are crucial. No matter what programming languages are you are using, I'm going to do a complete data structure series after this video. So please stay tuned."
+}

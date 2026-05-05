@@ -1,0 +1,383 @@
+{
+    "chunks": [
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 0.0,
+            "end": 5.12,
+            "text": " I haven't heard about any programming interview where they don't ask you about data structure."
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 5.12,
+            "end": 9.6,
+            "text": " In this video I'm going to tell you what is data structure and why are they so important."
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 9.6,
+            "end": 15.6,
+            "text": " When you're building a home you need certain building blocks and raw materials such as bricks,"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 15.6,
+            "end": 23.12,
+            "text": " wooden planks to build your furniture, metal roads etc. On top of that you apply the instructions for"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 23.12,
+            "end": 29.68,
+            "text": " building home and you get a home as a result. Similarly when you are building a software"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 29.68,
+            "end": 35.84,
+            "text": " application you need raw building blocks which are basically your data structures such as array,"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 35.84,
+            "end": 42.08,
+            "text": " linked list, tree etc. On top of that you apply the code instructions which operates on those"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 42.08,
+            "end": 48.480000000000004,
+            "text": " data structures and as a result you get a software application. So basically data structures are"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 48.48,
+            "end": 54.08,
+            "text": " building blocks or raw material for any software program and one cannot become a good programmer"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 54.08,
+            "end": 60.0,
+            "text": " without the sound understanding of data structure and the reason is you need to use right data"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 60.0,
+            "end": 66.4,
+            "text": " structure for a given problem. For example if you are building a window and if you start building"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 66.4,
+            "end": 73.75999999999999,
+            "text": " a window using bricks that's not going to be good. You have to use wooden material. So as a"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 73.76,
+            "end": 79.68,
+            "text": " software engineer your role is to pick the right data structure for a right problem."
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 79.68,
+            "end": 84.64,
+            "text": " Here I have visual representation of certain data structures such as at the top I have an array,"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 84.64,
+            "end": 92.4,
+            "text": " this one is linked list and there is a tree and these data structures are nothing but the containers"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 93.44,
+            "end": 100.32000000000001,
+            "text": " of storing data in a specific memory layout. For example you want to represent apple stock"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 100.39999999999999,
+            "end": 107.91999999999999,
+            "text": " price for five days and you want to ask questions to your program such as what was my price on day"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 107.91999999999999,
+            "end": 113.52,
+            "text": " one and what was my price on day three. So here you only care about sequence okay you're caring"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 113.52,
+            "end": 119.52,
+            "text": " about day one versus day two versus day three. In this case you can write a simple python program"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 119.52,
+            "end": 126.63999999999999,
+            "text": " which looks like this which stores the stock prices in a list and you can access that list"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 126.64,
+            "end": 132.48,
+            "text": " using the index operator and you can get a price on a certain day. But let's say your problem is"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 132.48,
+            "end": 139.36,
+            "text": " something like you want to store stock prices along with the dates and the question you are"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 139.36,
+            "end": 146.8,
+            "text": " asking to your software program is what was the price on a given date. In this case it makes sense"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 146.8,
+            "end": 157.12,
+            "text": " to use a dictionary where you can access the specific price on a day by using the dictionary"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 157.12,
+            "end": 164.8,
+            "text": " key. So you can see that I used two different data structure which was a list and a dictionary"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 164.8,
+            "end": 170.0,
+            "text": " which is actually a hash map behind the scene. I use these two data structure to solve two different"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 170.0,
+            "end": 175.60000000000002,
+            "text": " problems so it depends on what kind of problem you are solving based on that you need to pick"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 175.6,
+            "end": 181.28,
+            "text": " a right data structure. Now if you look at the memory layout of both of these data structures"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 181.28,
+            "end": 187.44,
+            "text": " for an array it looks something like this where the numbers are stored in a contiguous"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 188.07999999999998,
+            "end": 194.16,
+            "text": " memory locations and when I say memory I'm referring to a RAM. In case of dictionary"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 194.16,
+            "end": 200.72,
+            "text": " it uses hash map as a data structure behind the scene and the way hash map works is you have a key"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 201.35999999999999,
+            "end": 208.96,
+            "text": " on which you apply a hash function which will give you an address of a bucket and using that"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 208.96,
+            "end": 216.48,
+            "text": " address now you access a given element. This way you get order of one complexity for your search"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 216.48,
+            "end": 223.28,
+            "text": " and your search is really fast. Now if you are not good in data structures you might end up using"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 223.28,
+            "end": 230.0,
+            "text": " array for problem number two on right hand side and it will work but the program will not be as"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 230.0,
+            "end": 237.92,
+            "text": " efficient it will be hard to read and it will incur technical debt hence programming is art"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 237.92,
+            "end": 245.84,
+            "text": " as well as science and the art skills you will develop as a programmer as you gain more in-depth"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 245.84,
+            "end": 251.36,
+            "text": " understanding of data structures. So if you are becoming a data scientist data analyst or"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 251.36,
+            "end": 257.52,
+            "text": " or a programmer it is very important that you have a good understanding of data structures."
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 258.08,
+            "end": 263.44,
+            "text": " Here I have outlined some of the common data structure implementation in different languages"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 263.44,
+            "end": 269.68,
+            "text": " so remember that data structures is a conceptual thing different programming languages implement"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 269.68,
+            "end": 276.32,
+            "text": " data structures in different ways for example python or has a list as an implementation of"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 276.32,
+            "end": 280.79999999999995,
+            "text": " array data structure. In java arrays are implemented in two different ways one is"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 280.79999999999995,
+            "end": 286.24,
+            "text": " native array which is a static array and array list which is a dynamic array and we'll talk"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 286.24,
+            "end": 291.28000000000003,
+            "text": " about static and dynamic arrays in the next tutorial in c++ also there is native array as"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 291.28000000000003,
+            "end": 296.72,
+            "text": " well as std vector similarly for hash table also you can see on the screen different"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 296.72,
+            "end": 302.16,
+            "text": " implementation in different languages. So I hope it gives you some understanding on what data"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 302.16,
+            "end": 308.48,
+            "text": " structures are in this tutorial series I'm going to cover many data structures and their internals"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 308.48,
+            "end": 315.92,
+            "text": " I'm going to cover arrays, stack, queue, hash map trees etc so make sure you watch it and again let"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 315.92,
+            "end": 321.84000000000003,
+            "text": " me repeat myself you cannot become a good programmer without the sound understanding of"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 321.84000000000003,
+            "end": 326.40000000000003,
+            "text": " data structures it is like if you're playing cricket and if you don't know how to hold a bat"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 327.2,
+            "end": 334.32,
+            "text": " you can still play it but you won't become a good batsman and this is the reason why in every single"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 334.32,
+            "end": 339.84000000000003,
+            "text": " programming interview they ask you about data structures all right so if you have any question"
+        },
+        {
+            "number": "01",
+            "title": "Data Structures & Algorithms Tutorial in Python",
+            "start": 339.84,
+            "end": 346.4,
+            "text": " please post in a comment below also let me know what is your most favorite data structure"
+        }
+    ],
+    "text": " I haven't heard about any programming interview where they don't ask you about data structure. In this video I'm going to tell you what is data structure and why are they so important. When you're building a home you need certain building blocks and raw materials such as bricks, wooden planks to build your furniture, metal roads etc. On top of that you apply the instructions for building home and you get a home as a result. Similarly when you are building a software application you need raw building blocks which are basically your data structures such as array, linked list, tree etc. On top of that you apply the code instructions which operates on those data structures and as a result you get a software application. So basically data structures are building blocks or raw material for any software program and one cannot become a good programmer without the sound understanding of data structure and the reason is you need to use right data structure for a given problem. For example if you are building a window and if you start building a window using bricks that's not going to be good. You have to use wooden material. So as a software engineer your role is to pick the right data structure for a right problem. Here I have visual representation of certain data structures such as at the top I have an array, this one is linked list and there is a tree and these data structures are nothing but the containers of storing data in a specific memory layout. For example you want to represent apple stock price for five days and you want to ask questions to your program such as what was my price on day one and what was my price on day three. So here you only care about sequence okay you're caring about day one versus day two versus day three. In this case you can write a simple python program which looks like this which stores the stock prices in a list and you can access that list using the index operator and you can get a price on a certain day. But let's say your problem is something like you want to store stock prices along with the dates and the question you are asking to your software program is what was the price on a given date. In this case it makes sense to use a dictionary where you can access the specific price on a day by using the dictionary key. So you can see that I used two different data structure which was a list and a dictionary which is actually a hash map behind the scene. I use these two data structure to solve two different problems so it depends on what kind of problem you are solving based on that you need to pick a right data structure. Now if you look at the memory layout of both of these data structures for an array it looks something like this where the numbers are stored in a contiguous memory locations and when I say memory I'm referring to a RAM. In case of dictionary it uses hash map as a data structure behind the scene and the way hash map works is you have a key on which you apply a hash function which will give you an address of a bucket and using that address now you access a given element. This way you get order of one complexity for your search and your search is really fast. Now if you are not good in data structures you might end up using array for problem number two on right hand side and it will work but the program will not be as efficient it will be hard to read and it will incur technical debt hence programming is art as well as science and the art skills you will develop as a programmer as you gain more in-depth understanding of data structures. So if you are becoming a data scientist data analyst or or a programmer it is very important that you have a good understanding of data structures. Here I have outlined some of the common data structure implementation in different languages so remember that data structures is a conceptual thing different programming languages implement data structures in different ways for example python or has a list as an implementation of array data structure. In java arrays are implemented in two different ways one is native array which is a static array and array list which is a dynamic array and we'll talk about static and dynamic arrays in the next tutorial in c++ also there is native array as well as std vector similarly for hash table also you can see on the screen different implementation in different languages. So I hope it gives you some understanding on what data structures are in this tutorial series I'm going to cover many data structures and their internals I'm going to cover arrays, stack, queue, hash map trees etc so make sure you watch it and again let me repeat myself you cannot become a good programmer without the sound understanding of data structures it is like if you're playing cricket and if you don't know how to hold a bat you can still play it but you won't become a good batsman and this is the reason why in every single programming interview they ask you about data structures all right so if you have any question please post in a comment below also let me know what is your most favorite data structure"
+}

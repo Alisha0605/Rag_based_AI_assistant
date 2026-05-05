@@ -1,0 +1,1895 @@
+{
+    "chunks": [
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 0.0,
+            "end": 8.9,
+            "text": " In this data structure tutorial we are going to look into how to handle collisions in hash table in part 1 video"
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 8.9,
+            "end": 12.5,
+            "text": " which if you have not seen already I highly recommend you watch it."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 12.5,
+            "end": 22.7,
+            "text": " We implemented hash table in Python. We are going to take that class and we are going to enhance it to handle collision using separate chaining method."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 22.7,
+            "end": 29.7,
+            "text": " We will also go over linear probing and in the end we have a couple of interesting exercises for you to solve."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 30.5,
+            "end": 37.06,
+            "text": " Here in this picture I have a hash map where the key is for example March 6 and the value is 310."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 37.06,
+            "end": 41.7,
+            "text": " Using hash function we are finding appropriate index into our array."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 41.7,
+            "end": 54.42,
+            "text": " For example here for March 6 I have index 9 and that value gets stored here but when I get a collision which means for some other key let's say March 17"
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 54.42,
+            "end": 65.42,
+            "text": " I also get the same index. What do I do here? I need to do some spatial handling because now two keys are trying to store their values at the same location."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 65.42,
+            "end": 76.92,
+            "text": " Here we can use an approach called separate chaining or chaining where instead of directly storing the value we store a linked list or a list at every location."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 76.92,
+            "end": 81.92,
+            "text": " So first when March 6 came in we appended this element into our linked list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 81.92,
+            "end": 89.92,
+            "text": " Next time when we have a collision and second element comes in we just append it to that particular linked list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 89.92,
+            "end": 97.42,
+            "text": " This way this linked list can keep on growing and multiple keys can share the same hash value."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 97.92,
+            "end": 110.92,
+            "text": " The big O analysis here will be that usually for average case hash map search complexity is order of 1 which is a constant time."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 110.92,
+            "end": 123.92,
+            "text": " But in this case it might go up till order of n because imagine if you have a bad hashing function and all the elements all the keys generate same index."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 124.42,
+            "end": 129.42000000000002,
+            "text": " Then you will have all of your values stuck in one bucket and this will be a long linked list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 129.42000000000002,
+            "end": 136.42000000000002,
+            "text": " So in that case the search complexity is same as the complexity of a linked list which is order of n."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 136.42000000000002,
+            "end": 142.42000000000002,
+            "text": " And when now I want to retrieve value of March 17 first I use hash function to get an index which is 9."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 142.92,
+            "end": 158.92,
+            "text": " I go to index number 9 then I linearly search this linked list and for that reason it is important to have your key stored in each of these elements so that you know which value is associated with which key."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 158.92,
+            "end": 163.92,
+            "text": " The second approach for solving the collision is called linear probing."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 164.42,
+            "end": 177.42,
+            "text": " Here what we do is when for March 17 we get an index 9 and we find that there is already a value stored at this location we go to the next available location."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 177.42,
+            "end": 185.42,
+            "text": " Here my array is ending here but let's say if there was a 10th location which was empty then I would store March 17 at 10th location."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 185.92,
+            "end": 197.92,
+            "text": " But since I don't have 10 location I will go reverse look at 0th location that location is also filled out so then I go to location number one and here I store my March 17 value."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 197.92,
+            "end": 207.92,
+            "text": " It is called linear probing because I am linearly probing means searching for an empty slot to store my key value pair."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 208.42,
+            "end": 220.42,
+            "text": " I have another example where March 18 resolved to index 0 there was already a value so we went to index number 1 that is also filled so now you store your value at index number 2."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 220.42,
+            "end": 223.42,
+            "text": " Now let's implement chaining in Python."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 223.42,
+            "end": 229.42,
+            "text": " Here I have a Python class that we implemented in part one of this tutorial and this class is not handling collision."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 229.92,
+            "end": 237.92,
+            "text": " All it is doing it getting a hashing function and when you do get item or set item it will go to particular index in your array and store the value."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 237.92,
+            "end": 251.92,
+            "text": " I will show you what problem this class will have so here I have get hash function being called for March 6 and March 17 and you know that they both have the same index."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 252.42,
+            "end": 264.41999999999996,
+            "text": " So when I store value like this for March 6 I have value 120 March 17 it is 459 but since March 17 has the same index it would have overwritten the value for March 6."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 264.41999999999996,
+            "end": 280.41999999999996,
+            "text": " Hence when I say get me a value of March 6 I am getting 459 see I stored 120 but I am getting 459 and that is because of collision because March 17 this 459 value overwrote that."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 280.92,
+            "end": 283.92,
+            "text": " We are going to fix that collision in this same class here."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 283.92,
+            "end": 299.92,
+            "text": " The first thing I am going to do is instead of initializing none as individual element I will initialize empty array because now the each element is not just the value we are storing key value pair."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 300.42,
+            "end": 308.42,
+            "text": " So if you remember from our first presentation we store key value pair whenever we have collision so that we can locate the right element."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 308.42,
+            "end": 313.42,
+            "text": " That is why I am having array in each individual element."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 313.42,
+            "end": 317.42,
+            "text": " The get hash function remains the same we don't need to change that."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 317.42,
+            "end": 329.42,
+            "text": " We are now going to implement set item function in our original implementation we used to overwrite the value at index H but at index H now we have a link list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 329.92,
+            "end": 335.92,
+            "text": " So we need to iterate through the link list and find the right location to update our value."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 335.92,
+            "end": 342.92,
+            "text": " So the first thing we will do is in our link list is this element already exist."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 342.92,
+            "end": 352.92,
+            "text": " So it could happen that you might already have March 6 in your location and you will be like ok March 6 let's update the value with something else."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 353.42,
+            "end": 365.42,
+            "text": " For example here if you have something like this where initially you inserted March 6 but then next time you want to update the same value for that key."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 365.42,
+            "end": 369.42,
+            "text": " So we are going to handle this particular case first."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 369.42,
+            "end": 372.42,
+            "text": " So let's iterate through it."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 372.42,
+            "end": 376.42,
+            "text": " Now before we iterate through it let me show you simple case."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 376.92,
+            "end": 385.92,
+            "text": " Let's assume that at this index or this particular key does not exist."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 385.92,
+            "end": 391.92,
+            "text": " In that case what you will do is simply in that link list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 391.92,
+            "end": 402.92,
+            "text": " So this this particular thing this one is a link list or in Python we are just using a list here you want to update key value pair."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 403.42,
+            "end": 411.42,
+            "text": " This will be our simple scenario but that you will do it only if the key does not exist in that link list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 411.42,
+            "end": 415.42,
+            "text": " Hence you want to first find out if key exists or not."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 415.42,
+            "end": 429.42,
+            "text": " So you will say for index element in so enumerate is a function you use to iterate through the elements in your array."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 429.92,
+            "end": 443.92,
+            "text": " And if the length of element is equal to 2 and element 0 is equal to key which means for this key I already have an element."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 443.92,
+            "end": 447.92,
+            "text": " So that element you just change a value."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 447.92,
+            "end": 455.92,
+            "text": " So in that same element you will change a value but since we are inserting a tuple or tuples are immutable."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 456.42,
+            "end": 462.42,
+            "text": " So I cannot just say element 1 is equal to value."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 462.42,
+            "end": 466.42,
+            "text": " You know instead of tuple if you had used another array it might have worked."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 466.42,
+            "end": 472.42,
+            "text": " So I'm just going to insert a new tuple basically at the same location."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 472.42,
+            "end": 484.42,
+            "text": " So my location is first of all this and in that on that particular index I will store this key value location."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 484.92,
+            "end": 490.92,
+            "text": " I hope it makes sense if this is a little complex I would suggest you debug this in PyCharm."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 490.92,
+            "end": 496.92,
+            "text": " And when you step through the code you will get an exact idea of what I'm trying to do here."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 496.92,
+            "end": 499.92,
+            "text": " And this is found equal to true."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 499.92,
+            "end": 507.92,
+            "text": " So that happens the found thing becomes true and you break out of the loop."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 508.42,
+            "end": 512.4200000000001,
+            "text": " So let me break out of the loop."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 512.4200000000001,
+            "end": 518.4200000000001,
+            "text": " So found element is false initially."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 518.4200000000001,
+            "end": 530.4200000000001,
+            "text": " OK and then you do this thing if your element was not found which means I did not have this key in my hash table."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 530.4200000000001,
+            "end": 532.4200000000001,
+            "text": " That's why I'm inserting it fresh."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 532.92,
+            "end": 546.92,
+            "text": " But this scenario is to handle if the key already existed and if it already exists you are just modifying that key value pair."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 546.92,
+            "end": 548.92,
+            "text": " OK so I hope that makes sense."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 548.92,
+            "end": 552.92,
+            "text": " Let me just run it."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 552.92,
+            "end": 556.92,
+            "text": " So I did control enter and it executed."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 557.42,
+            "end": 561.42,
+            "text": " Now I'm gonna do let's say this."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 561.42,
+            "end": 565.42,
+            "text": " OK so let me remove this two thing."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 565.42,
+            "end": 567.42,
+            "text": " So that one is gone."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 567.42,
+            "end": 573.42,
+            "text": " So here I created a hash table object and here I am inserting couple of values."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 573.42,
+            "end": 577.42,
+            "text": " And in the previous implementation March 6 was showing 54 59."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 577.42,
+            "end": 579.42,
+            "text": " So let's see."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 579.42,
+            "end": 581.42,
+            "text": " So here this is working correct."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 581.42,
+            "end": 583.42,
+            "text": " I mean I don't have get item implemented."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 583.42,
+            "end": 585.42,
+            "text": " That's why it showed like this."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 585.92,
+            "end": 589.92,
+            "text": " But you can see that at that location now it is storing a linked list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 589.92,
+            "end": 595.92,
+            "text": " If you want to get a better idea you can just print this array."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 595.92,
+            "end": 603.92,
+            "text": " See in this array now every element is a list and that list has a key value pair."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 603.92,
+            "end": 609.92,
+            "text": " So March 6 and 17 gave a hash of index 9."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 609.92,
+            "end": 613.92,
+            "text": " So I'm at index 9 and here I have stored all these elements."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 614.42,
+            "end": 616.42,
+            "text": " So now I can modify my get function in the get function."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 616.42,
+            "end": 624.42,
+            "text": " What I'll do is I first get the index and then I treat through all the values in that index."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 624.42,
+            "end": 630.42,
+            "text": " And I try to return the value that matches this particular key."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 630.42,
+            "end": 632.42,
+            "text": " So let's modify our get item function."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 632.42,
+            "end": 634.42,
+            "text": " This part remains the same."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 634.42,
+            "end": 636.42,
+            "text": " You always want to get the hash."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 636.42,
+            "end": 642.42,
+            "text": " So for example just visualize you are calling get item for March 6 or March 17."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 642.42,
+            "end": 648.42,
+            "text": " In that case this hash H will return value 9."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 648.42,
+            "end": 650.42,
+            "text": " Okay."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 650.42,
+            "end": 656.42,
+            "text": " And when you have 9 now when I do self dot array H."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 656.42,
+            "end": 658.42,
+            "text": " Okay."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 658.42,
+            "end": 662.42,
+            "text": " This particular thing returns me this list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 662.42,
+            "end": 664.42,
+            "text": " This whole list it will return."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 664.42,
+            "end": 668.42,
+            "text": " So now I want to go through each of these elements in the list by running a for loop."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 668.42,
+            "end": 670.42,
+            "text": " And find out the appropriate value."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 670.42,
+            "end": 682.42,
+            "text": " So I will say for element in this if element 0 is equal to key."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 682.42,
+            "end": 684.42,
+            "text": " All right."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 684.42,
+            "end": 686.42,
+            "text": " So I want to say key."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 686.42,
+            "end": 688.42,
+            "text": " All right."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 688.42,
+            "end": 690.42,
+            "text": " So let me just change this to key."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 690.42,
+            "end": 698.42,
+            "text": " So for that key which is March 6 17 whatever if that matches you return element."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 698.42,
+            "end": 700.42,
+            "text": " Of one."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 700.42,
+            "end": 704.42,
+            "text": " See element 0 is this key which we are matching."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 704.42,
+            "end": 710.42,
+            "text": " If it matches return the second part which is the value itself."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 710.42,
+            "end": 712.42,
+            "text": " All right."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 712.42,
+            "end": 714.42,
+            "text": " So this looks good."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 714.42,
+            "end": 716.42,
+            "text": " If it cannot find the value then it will return none."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 716.42,
+            "end": 720.42,
+            "text": " So when you don't return anything in Python by default it returns none."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 720.42,
+            "end": 722.42,
+            "text": " So control enter."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 722.42,
+            "end": 724.42,
+            "text": " This thing is executed."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 724.42,
+            "end": 726.42,
+            "text": " Control enter again."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 726.42,
+            "end": 728.42,
+            "text": " Control enter again."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 728.42,
+            "end": 730.42,
+            "text": " Control enter."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 730.42,
+            "end": 732.42,
+            "text": " Control enter."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 732.42,
+            "end": 734.42,
+            "text": " So I have these values."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 734.42,
+            "end": 740.42,
+            "text": " Now let me do this March 17 or March 6."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 740.42,
+            "end": 744.42,
+            "text": " See March 6 is coming 78 which is the correct value."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 744.42,
+            "end": 748.42,
+            "text": " And when you do March 17 it will be 459."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 748.42,
+            "end": 750.42,
+            "text": " So now this is working."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 750.42,
+            "end": 754.42,
+            "text": " This fix the problem that we had with the previous implementation of hash table."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 754.42,
+            "end": 758.42,
+            "text": " Let's also implement our delete item function."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 758.42,
+            "end": 762.42,
+            "text": " So delete item can be implemented by overriding this method."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 762.42,
+            "end": 764.42,
+            "text": " These are all the Python standard operators."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 764.42,
+            "end": 766.42,
+            "text": " Okay."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 766.42,
+            "end": 770.42,
+            "text": " So delete item whenever you want to delete a key."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 770.42,
+            "end": 776.42,
+            "text": " As usual first you will get."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 776.42,
+            "end": 782.42,
+            "text": " Self dot get hash for a key."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 782.42,
+            "end": 794.42,
+            "text": " And then for index key value in enumerate enumerate what self dot array of edge."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 794.42,
+            "end": 798.42,
+            "text": " Because when you want to delete something let's say you want to delete March 17."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 798.42,
+            "end": 802.42,
+            "text": " You first locate the index which is number nine."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 802.42,
+            "end": 804.42,
+            "text": " So then you get this list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 804.42,
+            "end": 806.42,
+            "text": " So this list is this particular thing."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 806.42,
+            "end": 808.42,
+            "text": " This is that list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 808.42,
+            "end": 810.42,
+            "text": " Now you go through each of these elements in the list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 810.42,
+            "end": 812.42,
+            "text": " So I'm iterating this loop."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 812.42,
+            "end": 814.42,
+            "text": " You can see that."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 814.42,
+            "end": 816.42,
+            "text": " And whenever you find a particular element."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 816.42,
+            "end": 818.42,
+            "text": " Let's say I find March 17."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 818.42,
+            "end": 822.42,
+            "text": " That is something that you want to delete."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 822.42,
+            "end": 824.42,
+            "text": " So here."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 824.42,
+            "end": 830.42,
+            "text": " If instead of KV I will just use element."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 830.42,
+            "end": 836.42,
+            "text": " If element of zero because zero always have a key is equal to key."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 836.42,
+            "end": 840.42,
+            "text": " Then we found the right element to delete."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 840.42,
+            "end": 846.42,
+            "text": " And here you will say delete self dot array."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 846.42,
+            "end": 848.42,
+            "text": " H."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 848.42,
+            "end": 850.42,
+            "text": " Okay."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 850.42,
+            "end": 852.42,
+            "text": " And at that edge I want to delete this particular index."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 852.42,
+            "end": 854.42,
+            "text": " So this edge."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 854.42,
+            "end": 856.42,
+            "text": " Let's say if you're trying to delete March 17."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 856.42,
+            "end": 858.42,
+            "text": " This edge will be number nine."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 858.42,
+            "end": 860.42,
+            "text": " Okay."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 860.42,
+            "end": 862.42,
+            "text": " So number nine is this."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 862.42,
+            "end": 864.42,
+            "text": " In that we have another list."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 864.42,
+            "end": 866.42,
+            "text": " And the index to delete in that list is one."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 866.42,
+            "end": 868.42,
+            "text": " Because this is zero."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 868.42,
+            "end": 870.42,
+            "text": " This is one."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 870.42,
+            "end": 872.42,
+            "text": " So one we want to delete."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 872.42,
+            "end": 874.42,
+            "text": " So that index is one."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 874.42,
+            "end": 876.42,
+            "text": " Okay."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 876.42,
+            "end": 878.42,
+            "text": " Control enter."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 878.42,
+            "end": 880.42,
+            "text": " So this executes this control enter control enter."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 880.42,
+            "end": 882.42,
+            "text": " I'm executing all of this."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 882.42,
+            "end": 884.42,
+            "text": " And now let's say delete."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 884.42,
+            "end": 886.42,
+            "text": " I want to delete."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 886.42,
+            "end": 888.42,
+            "text": " March 17."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 888.42,
+            "end": 890.42,
+            "text": " Okay."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 890.42,
+            "end": 892.42,
+            "text": " It executed fine."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 892.42,
+            "end": 894.42,
+            "text": " Without any complaints."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 894.42,
+            "end": 896.42,
+            "text": " But let's see if it worked really."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 896.42,
+            "end": 898.42,
+            "text": " Voila."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 898.42,
+            "end": 900.42,
+            "text": " Now this is working."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 900.42,
+            "end": 902.42,
+            "text": " See March 6 March 17."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 902.42,
+            "end": 904.42,
+            "text": " You can also delete March 6."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 904.42,
+            "end": 906.42,
+            "text": " And see what happens."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 906.42,
+            "end": 908.42,
+            "text": " So March 6 here."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 908.42,
+            "end": 910.42,
+            "text": " Control enter."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 910.42,
+            "end": 912.42,
+            "text": " And then t dot array."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 912.42,
+            "end": 914.42,
+            "text": " T dot array."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 914.42,
+            "end": 916.42,
+            "text": " See March 6 is also gone."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 916.42,
+            "end": 918.42,
+            "text": " That was the last element you had."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 918.42,
+            "end": 920.42,
+            "text": " Now when you delete this."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 920.42,
+            "end": 922.42,
+            "text": " You have to delete the last element you had."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 922.42,
+            "end": 924.42,
+            "text": " Now when you try to retrieve the value of March 6."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 924.42,
+            "end": 926.42,
+            "text": " Of course it's going to return none."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 926.42,
+            "end": 928.42,
+            "text": " But you have other elements."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 928.42,
+            "end": 930.42,
+            "text": " Such as March 9 for example."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 930.42,
+            "end": 932.42,
+            "text": " Whose value is 4."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 932.42,
+            "end": 934.42,
+            "text": " So when you do March 9."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 934.42,
+            "end": 936.42,
+            "text": " You get value 4 back."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 936.42,
+            "end": 938.42,
+            "text": " So this hash table seems to be working okay."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 938.42,
+            "end": 940.42,
+            "text": " Now comes the most interesting part."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 940.42,
+            "end": 942.42,
+            "text": " Of these tutorials."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 942.42,
+            "end": 944.42,
+            "text": " Which is an exercise."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 944.42,
+            "end": 946.42,
+            "text": " Without doing this exercise."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 946.42,
+            "end": 948.42,
+            "text": " It's all useless guys."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 948.42,
+            "end": 950.42,
+            "text": " So you have to work on these exercises."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 950.42,
+            "end": 952.42,
+            "text": " I have solution links."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 952.42,
+            "end": 954.42,
+            "text": " But you will click on solution link."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 954.42,
+            "end": 958.42,
+            "text": " Only after you have tried it yourself."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 958.42,
+            "end": 960.42,
+            "text": " Alright."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 960.42,
+            "end": 962.42,
+            "text": " So I have 4 different exercises."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 962.42,
+            "end": 964.42,
+            "text": " The fourth exercise is little complex."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 964.42,
+            "end": 966.42,
+            "text": " Where I am asking you to implement linear probing."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 966.42,
+            "end": 968.42,
+            "text": " In your hash table."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 968.42,
+            "end": 970.42,
+            "text": " But if you have already watched this particular tutorial."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 970.42,
+            "end": 972.42,
+            "text": " On how to implement using chaining."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 972.42,
+            "end": 974.42,
+            "text": " I think you can get it."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 974.42,
+            "end": 976.42,
+            "text": " By doing this."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 976.42,
+            "end": 978.42,
+            "text": " So if you are doing chaining."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 978.42,
+            "end": 980.42,
+            "text": " I think you can get some insights from that."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 980.42,
+            "end": 982.42,
+            "text": " So just take that same class and modify it."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 982.42,
+            "end": 984.42,
+            "text": " And there are some other exercises."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 984.42,
+            "end": 986.42,
+            "text": " So read through the description."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 986.42,
+            "end": 988.42,
+            "text": " And try to solve these problems."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 988.42,
+            "end": 990.42,
+            "text": " I am also providing CSV files."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 990.42,
+            "end": 992.42,
+            "text": " For example here."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 992.42,
+            "end": 994.42,
+            "text": " Now many times people ask me that."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 994.42,
+            "end": 996.42,
+            "text": " Okay how do I download this CSV file."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 996.42,
+            "end": 998.42,
+            "text": " So to download my entire repository."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 998.42,
+            "end": 1000.42,
+            "text": " What you should do is."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1000.42,
+            "end": 1002.42,
+            "text": " You should go to the root."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1002.42,
+            "end": 1004.42,
+            "text": " Which is py."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1004.42,
+            "end": 1006.42,
+            "text": " Go here."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1006.42,
+            "end": 1008.42,
+            "text": " And when you say clone or download."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1008.42,
+            "end": 1010.42,
+            "text": " This way you can download the entire repository."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1010.42,
+            "end": 1012.42,
+            "text": " With all my tutorials."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1012.42,
+            "end": 1014.42,
+            "text": " And in data structure."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1014.42,
+            "end": 1016.42,
+            "text": " So if you go inside data structure."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1016.42,
+            "end": 1018.42,
+            "text": " See I have all these different tutorials."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1018.42,
+            "end": 1020.42,
+            "text": " And hash table collisions."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1020.42,
+            "end": 1022.42,
+            "text": " When you go here."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1022.42,
+            "end": 1024.42,
+            "text": " In the solution."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1024.42,
+            "end": 1026.42,
+            "text": " I have."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1026.42,
+            "end": 1028.42,
+            "text": " This CSV file."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1028.42,
+            "end": 1030.42,
+            "text": " Poem.txt etc."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1030.42,
+            "end": 1032.42,
+            "text": " So when you clone the entire repository."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1032.42,
+            "end": 1034.42,
+            "text": " By going to py."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1034.42,
+            "end": 1036.42,
+            "text": " Clicking on this green button."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1036.42,
+            "end": 1038.42,
+            "text": " You will get those files."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1038.42,
+            "end": 1040.42,
+            "text": " So get those files."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1040.42,
+            "end": 1042.42,
+            "text": " Work on those exercises."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1042.42,
+            "end": 1044.42,
+            "text": " And post your solutions."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1044.42,
+            "end": 1046.42,
+            "text": " In a video comment below."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1046.42,
+            "end": 1048.42,
+            "text": " You can also match your solution with my solution."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1048.42,
+            "end": 1050.42,
+            "text": " By clicking on this link."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1050.42,
+            "end": 1052.42,
+            "text": " But first try it out yourself."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1052.42,
+            "end": 1054.42,
+            "text": " So thank you for watching."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1054.42,
+            "end": 1056.42,
+            "text": " I hope this two part."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1056.42,
+            "end": 1058.42,
+            "text": " Video series."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1058.42,
+            "end": 1060.42,
+            "text": " On HashMap has clarified your doubts."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1060.42,
+            "end": 1062.42,
+            "text": " Remember data structures is a hot topic."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1062.42,
+            "end": 1064.42,
+            "text": " When it comes to programming interviews."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1064.42,
+            "end": 1066.42,
+            "text": " Or data science."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1066.42,
+            "end": 1068.42,
+            "text": " Data analyst interviews."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1068.42,
+            "end": 1070.42,
+            "text": " So having in depth understanding of data structure."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1070.42,
+            "end": 1072.42,
+            "text": " Is very very important."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1072.42,
+            "end": 1074.42,
+            "text": " Hence it's very much needed."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1074.42,
+            "end": 1076.42,
+            "text": " That you watch this whole."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1076.42,
+            "end": 1078.42,
+            "text": " Data structure tutorial series."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1078.42,
+            "end": 1080.42,
+            "text": " You work on these exercises."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1080.42,
+            "end": 1082.42,
+            "text": " You get an idea on the big o analysis."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1082.42,
+            "end": 1084.42,
+            "text": " Between different data structures."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1084.42,
+            "end": 1086.42,
+            "text": " Link for the exercise."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1086.42,
+            "end": 1088.42,
+            "text": " This link and the code that I went through."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1088.42,
+            "end": 1090.42,
+            "text": " Those links are provided in video description."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1090.42,
+            "end": 1092.42,
+            "text": " So always check video description."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1092.42,
+            "end": 1094.42,
+            "text": " For any of my videos."
+        },
+        {
+            "number": "06",
+            "title": "Collision Handling In Hash Table",
+            "start": 1094.42,
+            "end": 1096.42,
+            "text": " I provide ton of useful information there."
+        }
+    ],
+    "text": " In this data structure tutorial we are going to look into how to handle collisions in hash table in part 1 video which if you have not seen already I highly recommend you watch it. We implemented hash table in Python. We are going to take that class and we are going to enhance it to handle collision using separate chaining method. We will also go over linear probing and in the end we have a couple of interesting exercises for you to solve. Here in this picture I have a hash map where the key is for example March 6 and the value is 310. Using hash function we are finding appropriate index into our array. For example here for March 6 I have index 9 and that value gets stored here but when I get a collision which means for some other key let's say March 17 I also get the same index. What do I do here? I need to do some spatial handling because now two keys are trying to store their values at the same location. Here we can use an approach called separate chaining or chaining where instead of directly storing the value we store a linked list or a list at every location. So first when March 6 came in we appended this element into our linked list. Next time when we have a collision and second element comes in we just append it to that particular linked list. This way this linked list can keep on growing and multiple keys can share the same hash value. The big O analysis here will be that usually for average case hash map search complexity is order of 1 which is a constant time. But in this case it might go up till order of n because imagine if you have a bad hashing function and all the elements all the keys generate same index. Then you will have all of your values stuck in one bucket and this will be a long linked list. So in that case the search complexity is same as the complexity of a linked list which is order of n. And when now I want to retrieve value of March 17 first I use hash function to get an index which is 9. I go to index number 9 then I linearly search this linked list and for that reason it is important to have your key stored in each of these elements so that you know which value is associated with which key. The second approach for solving the collision is called linear probing. Here what we do is when for March 17 we get an index 9 and we find that there is already a value stored at this location we go to the next available location. Here my array is ending here but let's say if there was a 10th location which was empty then I would store March 17 at 10th location. But since I don't have 10 location I will go reverse look at 0th location that location is also filled out so then I go to location number one and here I store my March 17 value. It is called linear probing because I am linearly probing means searching for an empty slot to store my key value pair. I have another example where March 18 resolved to index 0 there was already a value so we went to index number 1 that is also filled so now you store your value at index number 2. Now let's implement chaining in Python. Here I have a Python class that we implemented in part one of this tutorial and this class is not handling collision. All it is doing it getting a hashing function and when you do get item or set item it will go to particular index in your array and store the value. I will show you what problem this class will have so here I have get hash function being called for March 6 and March 17 and you know that they both have the same index. So when I store value like this for March 6 I have value 120 March 17 it is 459 but since March 17 has the same index it would have overwritten the value for March 6. Hence when I say get me a value of March 6 I am getting 459 see I stored 120 but I am getting 459 and that is because of collision because March 17 this 459 value overwrote that. We are going to fix that collision in this same class here. The first thing I am going to do is instead of initializing none as individual element I will initialize empty array because now the each element is not just the value we are storing key value pair. So if you remember from our first presentation we store key value pair whenever we have collision so that we can locate the right element. That is why I am having array in each individual element. The get hash function remains the same we don't need to change that. We are now going to implement set item function in our original implementation we used to overwrite the value at index H but at index H now we have a link list. So we need to iterate through the link list and find the right location to update our value. So the first thing we will do is in our link list is this element already exist. So it could happen that you might already have March 6 in your location and you will be like ok March 6 let's update the value with something else. For example here if you have something like this where initially you inserted March 6 but then next time you want to update the same value for that key. So we are going to handle this particular case first. So let's iterate through it. Now before we iterate through it let me show you simple case. Let's assume that at this index or this particular key does not exist. In that case what you will do is simply in that link list. So this this particular thing this one is a link list or in Python we are just using a list here you want to update key value pair. This will be our simple scenario but that you will do it only if the key does not exist in that link list. Hence you want to first find out if key exists or not. So you will say for index element in so enumerate is a function you use to iterate through the elements in your array. And if the length of element is equal to 2 and element 0 is equal to key which means for this key I already have an element. So that element you just change a value. So in that same element you will change a value but since we are inserting a tuple or tuples are immutable. So I cannot just say element 1 is equal to value. You know instead of tuple if you had used another array it might have worked. So I'm just going to insert a new tuple basically at the same location. So my location is first of all this and in that on that particular index I will store this key value location. I hope it makes sense if this is a little complex I would suggest you debug this in PyCharm. And when you step through the code you will get an exact idea of what I'm trying to do here. And this is found equal to true. So that happens the found thing becomes true and you break out of the loop. So let me break out of the loop. So found element is false initially. OK and then you do this thing if your element was not found which means I did not have this key in my hash table. That's why I'm inserting it fresh. But this scenario is to handle if the key already existed and if it already exists you are just modifying that key value pair. OK so I hope that makes sense. Let me just run it. So I did control enter and it executed. Now I'm gonna do let's say this. OK so let me remove this two thing. So that one is gone. So here I created a hash table object and here I am inserting couple of values. And in the previous implementation March 6 was showing 54 59. So let's see. So here this is working correct. I mean I don't have get item implemented. That's why it showed like this. But you can see that at that location now it is storing a linked list. If you want to get a better idea you can just print this array. See in this array now every element is a list and that list has a key value pair. So March 6 and 17 gave a hash of index 9. So I'm at index 9 and here I have stored all these elements. So now I can modify my get function in the get function. What I'll do is I first get the index and then I treat through all the values in that index. And I try to return the value that matches this particular key. So let's modify our get item function. This part remains the same. You always want to get the hash. So for example just visualize you are calling get item for March 6 or March 17. In that case this hash H will return value 9. Okay. And when you have 9 now when I do self dot array H. Okay. This particular thing returns me this list. This whole list it will return. So now I want to go through each of these elements in the list by running a for loop. And find out the appropriate value. So I will say for element in this if element 0 is equal to key. All right. So I want to say key. All right. So let me just change this to key. So for that key which is March 6 17 whatever if that matches you return element. Of one. See element 0 is this key which we are matching. If it matches return the second part which is the value itself. All right. So this looks good. If it cannot find the value then it will return none. So when you don't return anything in Python by default it returns none. So control enter. This thing is executed. Control enter again. Control enter again. Control enter. Control enter. So I have these values. Now let me do this March 17 or March 6. See March 6 is coming 78 which is the correct value. And when you do March 17 it will be 459. So now this is working. This fix the problem that we had with the previous implementation of hash table. Let's also implement our delete item function. So delete item can be implemented by overriding this method. These are all the Python standard operators. Okay. So delete item whenever you want to delete a key. As usual first you will get. Self dot get hash for a key. And then for index key value in enumerate enumerate what self dot array of edge. Because when you want to delete something let's say you want to delete March 17. You first locate the index which is number nine. So then you get this list. So this list is this particular thing. This is that list. Now you go through each of these elements in the list. So I'm iterating this loop. You can see that. And whenever you find a particular element. Let's say I find March 17. That is something that you want to delete. So here. If instead of KV I will just use element. If element of zero because zero always have a key is equal to key. Then we found the right element to delete. And here you will say delete self dot array. H. Okay. And at that edge I want to delete this particular index. So this edge. Let's say if you're trying to delete March 17. This edge will be number nine. Okay. So number nine is this. In that we have another list. And the index to delete in that list is one. Because this is zero. This is one. So one we want to delete. So that index is one. Okay. Control enter. So this executes this control enter control enter. I'm executing all of this. And now let's say delete. I want to delete. March 17. Okay. It executed fine. Without any complaints. But let's see if it worked really. Voila. Now this is working. See March 6 March 17. You can also delete March 6. And see what happens. So March 6 here. Control enter. And then t dot array. T dot array. See March 6 is also gone. That was the last element you had. Now when you delete this. You have to delete the last element you had. Now when you try to retrieve the value of March 6. Of course it's going to return none. But you have other elements. Such as March 9 for example. Whose value is 4. So when you do March 9. You get value 4 back. So this hash table seems to be working okay. Now comes the most interesting part. Of these tutorials. Which is an exercise. Without doing this exercise. It's all useless guys. So you have to work on these exercises. I have solution links. But you will click on solution link. Only after you have tried it yourself. Alright. So I have 4 different exercises. The fourth exercise is little complex. Where I am asking you to implement linear probing. In your hash table. But if you have already watched this particular tutorial. On how to implement using chaining. I think you can get it. By doing this. So if you are doing chaining. I think you can get some insights from that. So just take that same class and modify it. And there are some other exercises. So read through the description. And try to solve these problems. I am also providing CSV files. For example here. Now many times people ask me that. Okay how do I download this CSV file. So to download my entire repository. What you should do is. You should go to the root. Which is py. Go here. And when you say clone or download. This way you can download the entire repository. With all my tutorials. And in data structure. So if you go inside data structure. See I have all these different tutorials. And hash table collisions. When you go here. In the solution. I have. This CSV file. Poem.txt etc. So when you clone the entire repository. By going to py. Clicking on this green button. You will get those files. So get those files. Work on those exercises. And post your solutions. In a video comment below. You can also match your solution with my solution. By clicking on this link. But first try it out yourself. So thank you for watching. I hope this two part. Video series. On HashMap has clarified your doubts. Remember data structures is a hot topic. When it comes to programming interviews. Or data science. Data analyst interviews. So having in depth understanding of data structure. Is very very important. Hence it's very much needed. That you watch this whole. Data structure tutorial series. You work on these exercises. You get an idea on the big o analysis. Between different data structures. Link for the exercise. This link and the code that I went through. Those links are provided in video description. So always check video description. For any of my videos. I provide ton of useful information there."
+}

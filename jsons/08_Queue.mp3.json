@@ -1,0 +1,1258 @@
+{
+    "chunks": [
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 0.0,
+            "end": 5.88,
+            "text": " We're going to discuss Q data structure in this tutorial and here is a list of topics along with their timeline."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 5.88,
+            "end": 8.120000000000001,
+            "text": " So if you want to skip ahead, feel free."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 8.120000000000001,
+            "end": 14.52,
+            "text": " You might have used portal such as Yahoo Finance or money control dot com to track down the stock prices."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 14.52,
+            "end": 22.56,
+            "text": " Now, the way these portals get stock prices is from stock exchanges such as New York Stock Exchange."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 22.56,
+            "end": 29.96,
+            "text": " And if you look at the technical architecture, the engineering team sitting at New York Stock Exchange will be supplying"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 30.0,
+            "end": 36.44,
+            "text": " the prices. Let's say these are the prices for a Walmart stock at 11 o'clock, one minute."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 36.44,
+            "end": 43.480000000000004,
+            "text": " The price was 131 and then at two minute the price was 132.12."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 43.480000000000004,
+            "end": 53.2,
+            "text": " They supply these prices continuously to a portal like Yahoo Finance and they will display various charts and information."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 53.24,
+            "end": 62.68000000000001,
+            "text": " Now, going deeper into technical architecture, one way to solve this problem would be the engineering team at Yahoo Finance will"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 62.68000000000001,
+            "end": 71.08,
+            "text": " develop an HTTP server which can accept the HTTP post request coming in from New York Stock Exchange."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 71.08,
+            "end": 81.12,
+            "text": " So the engineering team sitting here in NYSC would make HTTP post calls along with these JSON objects."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 81.12,
+            "end": 85.16000000000001,
+            "text": " This could be one architecture and it will work this way."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 85.16000000000001,
+            "end": 89.4,
+            "text": " You can supply the stock prices to the other end."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 89.4,
+            "end": 92.36,
+            "text": " But there are a couple of issues with this architecture."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 92.36,
+            "end": 97.56,
+            "text": " The first problem is what if the HTTP server is down?"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 97.56,
+            "end": 104.96000000000001,
+            "text": " In that case, these guys will be making the calls and it will result into loss of messages."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 104.96,
+            "end": 112.08,
+            "text": " So the prices during the time frame that the HTTP server was down would be lost."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 112.08,
+            "end": 114.32,
+            "text": " So all these prices will be lost."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 114.32,
+            "end": 120.28,
+            "text": " And for Yahoo Finance, let's say after five minutes, the server comes back up."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 120.28,
+            "end": 127.11999999999999,
+            "text": " There is no way to retrieve those old prices because they made these synchronous calls,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 127.11999999999999,
+            "end": 132.4,
+            "text": " which Yahoo Finance guys couldn't process because their server was down."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 132.4,
+            "end": 135.28,
+            "text": " And now you lost all that information."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 135.28,
+            "end": 141.36,
+            "text": " Other issue is tomorrow if Google Finance wants to receive the same pricing feed,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 141.36,
+            "end": 152.08,
+            "text": " now the engineering team at NYSC will have to change their code and use Google's URL to supply them the prices."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 152.08,
+            "end": 155.68,
+            "text": " This is called tightly coupled architecture."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 155.68,
+            "end": 161.20000000000002,
+            "text": " And it has a lot of issues such as every time you want to onboard a new consumer,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 161.2,
+            "end": 166.79999999999998,
+            "text": " you have to make code changes and the system is tightly coupled."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 166.79999999999998,
+            "end": 173.2,
+            "text": " Let's say if there is any change on the consumer side, then producer side will also have to change."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 173.2,
+            "end": 175.64,
+            "text": " And it's a nasty infrastructure."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 175.64,
+            "end": 177.92,
+            "text": " There are just a lot of issues."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 177.92,
+            "end": 187.39999999999998,
+            "text": " What if you had a memory buffer like this where NYSC can just put the prices one by one."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 187.4,
+            "end": 192.64000000000001,
+            "text": " So at 11 o'clock, one minute, they put this price at two minute."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 192.64000000000001,
+            "end": 196.92000000000002,
+            "text": " They put this price and they just keep on pushing these prices."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 196.92000000000002,
+            "end": 206.12,
+            "text": " And on the other hand side, Yahoo Finance or Google Finance guys can receive these prices in the order that they were pushed in."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 206.12,
+            "end": 212.28,
+            "text": " Now, there are ways where once Yahoo Finance consumes this particular price,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 212.28,
+            "end": 217.24,
+            "text": " you know, their pointer will move here so that Google Finance can still consume this."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 217.24,
+            "end": 222.08,
+            "text": " It's not like once Yahoo Finance consume this price, Google Finance cannot consume it."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 222.08,
+            "end": 224.32000000000002,
+            "text": " They will have a different pointer."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 224.32000000000002,
+            "end": 227.16,
+            "text": " So that will work out. So don't worry about that."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 227.16,
+            "end": 236.4,
+            "text": " But this data structure that we used here is called Q and Q allows you to establish loose coupling."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 236.4,
+            "end": 245.0,
+            "text": " So when there is a loose coupling between these system tomorrow, let's say if money control dot com wants to use these prices,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 245.04,
+            "end": 248.6,
+            "text": " NYSC doesn't have to make any change, actually."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 248.6,
+            "end": 255.84,
+            "text": " They can just keep on pushing the prices to the same memory buffer and money control can just consume it."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 255.84,
+            "end": 262.12,
+            "text": " So it's a very flexible infrastructure with minimum amount of issue."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 262.12,
+            "end": 274.08,
+            "text": " This problem is also called producer consumer problem, where one entity is producing some information and one other entity is consuming the information"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 274.08,
+            "end": 280.15999999999997,
+            "text": " produced by a producer in a way that they are not tightly coupled here."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 280.15999999999997,
+            "end": 284.28,
+            "text": " Whatever is pushed first in the buffer is consumed first."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 284.28,
+            "end": 289.96,
+            "text": " Hence, it is called FIFO or first in first out data structure."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 289.96,
+            "end": 299.76,
+            "text": " If you remember from our last stack data structure, it was last in first out versus Q is first in first out."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 299.76,
+            "end": 302.88,
+            "text": " And you have already noticed Q in real life."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 302.88,
+            "end": 309.71999999999997,
+            "text": " Let's say if you are at a movie theater buying tickets, whoever is standing first will get the first turn."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 309.71999999999997,
+            "end": 312.24,
+            "text": " So it's like first in first out."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 312.24,
+            "end": 319.76,
+            "text": " These are the code snippets in different programming languages for Q along with the Q classes."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 319.76,
+            "end": 323.64,
+            "text": " For example, Java uses linked list as a Q implementation."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 323.64,
+            "end": 328.52,
+            "text": " So this is not a typo. It actually uses linked list as an implementation for Q."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 328.52,
+            "end": 333.88,
+            "text": " So Q is an interface which is implemented by linked list data structure."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 333.88,
+            "end": 339.68,
+            "text": " Here you see like you are adding 5 and 89 and when you say remove, you will get 5 back."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 339.68,
+            "end": 345.24,
+            "text": " Similarly, in Python, you can use one of these three approaches to implement Q."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 345.24,
+            "end": 349.0,
+            "text": " Now we'll see how to use Q in Python."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 349.0,
+            "end": 351.56,
+            "text": " You can use list as a Q in Python."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 351.56,
+            "end": 355.64,
+            "text": " Here I have created a list called Walmart stock price Q."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 355.64,
+            "end": 361.08,
+            "text": " And whenever you want to insert an element in the queue, you can use this insert operation."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 361.08,
+            "end": 363.56,
+            "text": " You're always inserting at the 0th position."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 363.56,
+            "end": 373.88,
+            "text": " OK, so the first price that you had was this and the second price you had was this, let's say."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 376.2,
+            "end": 379.08,
+            "text": " And let me insert one more price called 135."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 379.08,
+            "end": 388.2,
+            "text": " Every time when I insert an element at 0th position, remaining elements get pushed forward."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 388.2,
+            "end": 394.84,
+            "text": " OK, when you do this and when I look at my queue right now."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 397.15999999999997,
+            "end": 399.0,
+            "text": " So the queue will look like this."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 400.28,
+            "end": 403.32,
+            "text": " So you see you inserted 131 first."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 403.32,
+            "end": 407.24,
+            "text": " So 131 is here, then 132, 135."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 407.24,
+            "end": 414.12,
+            "text": " Now when you do pop, Q is first in first out data structure stack is last in first out."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 414.12,
+            "end": 420.04,
+            "text": " So when I do pop, just tell me what do you expect to get out of this pop operation?"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 420.68,
+            "end": 422.36,
+            "text": " It is first in first out."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 422.36,
+            "end": 426.28000000000003,
+            "text": " So the first thing that was in was 131.10."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 427.16,
+            "end": 430.12,
+            "text": " When you do pop, see you got that thing back."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 430.12,
+            "end": 440.36,
+            "text": " When you do pop again, you will get 132.12."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 440.36,
+            "end": 444.36,
+            "text": " Pop again, you got the last element 135."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 444.36,
+            "end": 445.8,
+            "text": " Now my queue is empty."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 445.8,
+            "end": 448.84000000000003,
+            "text": " So when I do pop again, imagine what's going to happen."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 449.4,
+            "end": 451.56,
+            "text": " Yes, it's going to throw an exception."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 451.56,
+            "end": 459.0,
+            "text": " While list can work OK as a queue, it has problems associated with dynamic array."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 459.0,
+            "end": 463.16,
+            "text": " In our past tutorials, we have seen what kind of issues you might face when you are using"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 463.16,
+            "end": 469.0,
+            "text": " dynamic array, such as when you're allocating new elements and if it exceeds the capacity,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 469.0,
+            "end": 474.36,
+            "text": " it will have to allocate new memory area and then it will have to copy all those elements."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 474.36,
+            "end": 478.92,
+            "text": " OK, so using list is not very much recommended as a queue."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 479.56,
+            "end": 486.04,
+            "text": " You can use other approach, which is using DQ from collections module."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 486.20000000000005,
+            "end": 490.6,
+            "text": " Now in last tutorial, we used DQ as a stack."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 490.6,
+            "end": 493.40000000000003,
+            "text": " So DQ is double ended queue."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 493.40000000000003,
+            "end": 494.36,
+            "text": " It's very flexible."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 494.36,
+            "end": 497.64000000000004,
+            "text": " It can be used as a stack as well as a queue."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 497.64000000000004,
+            "end": 504.36,
+            "text": " So here I have created a variable called queue, which is an instance of DQ."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 504.92,
+            "end": 509.16,
+            "text": " And let's see how we can use it as our queue data structure."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 509.16,
+            "end": 513.16,
+            "text": " So this has a function called append left."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 513.3199999999999,
+            "end": 516.28,
+            "text": " This is the documentation of DQ."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 517.24,
+            "end": 519.7199999999999,
+            "text": " If it was stacked, we would have used append."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 519.7199999999999,
+            "end": 523.0799999999999,
+            "text": " We already did that in our last tutorial on stack."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 523.64,
+            "end": 527.88,
+            "text": " But in queue, you're always appending at the left hand side."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 530.28,
+            "end": 533.48,
+            "text": " So I'll append bunch of values."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 533.48,
+            "end": 538.4399999999999,
+            "text": " OK, so let me append whatever some random values."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 539.4000000000001,
+            "end": 541.1600000000001,
+            "text": " Whatever some random values."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 542.6,
+            "end": 546.9200000000001,
+            "text": " And then when I do queue.pop, tell me what do you expect?"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 547.6400000000001,
+            "end": 550.5200000000001,
+            "text": " Queue is first in first out data structure."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 550.5200000000001,
+            "end": 555.72,
+            "text": " So whoever got first in, you know, five that comes out first."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 558.2800000000001,
+            "end": 563.6400000000001,
+            "text": " Very obvious, like if you're standing in a queue to buy a ticket for your train,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 564.52,
+            "end": 568.68,
+            "text": " whoever got into queue first will get his ticket first."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 568.68,
+            "end": 569.0,
+            "text": " Right."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 569.0,
+            "end": 574.28,
+            "text": " It's just a simple principle of queue that we use in our day to day life."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 576.28,
+            "end": 580.36,
+            "text": " And now you then you do queue.pop and you get 27 back."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 580.36,
+            "end": 585.56,
+            "text": " You do queue.pop one more time and it will throw you an exception."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 585.56,
+            "end": 593.08,
+            "text": " So now let's implement a proper queue class in Python using collection.dq."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 593.08,
+            "end": 596.5200000000001,
+            "text": " And just to save some time, I'm going to just copy paste the whole class"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 596.5200000000001,
+            "end": 598.6,
+            "text": " because the class implementation is pretty simple."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 599.32,
+            "end": 606.2800000000001,
+            "text": " Here I'm creating a class where there is a class object called buffer,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 606.2800000000001,
+            "end": 608.0400000000001,
+            "text": " which is an instance of DQ."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 609.1600000000001,
+            "end": 613.08,
+            "text": " Queue will typically have enqueue and DQ method."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 613.08,
+            "end": 617.32,
+            "text": " Enqueue is placing an element in the queue."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 617.32,
+            "end": 621.8000000000001,
+            "text": " It's like you are standing in the queue to buy your movie ticket."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 622.5999999999999,
+            "end": 625.56,
+            "text": " And DQ means you bought your ticket."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 625.56,
+            "end": 627.3199999999999,
+            "text": " So now you are out of the queue."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 627.3199999999999,
+            "end": 630.5999999999999,
+            "text": " And these are helper methods, whether the queue is empty or not."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 630.5999999999999,
+            "end": 631.88,
+            "text": " And what is the size?"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 631.88,
+            "end": 636.68,
+            "text": " So if you look at this class, pretty straightforward, very, very simple class."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 636.68,
+            "end": 645.0,
+            "text": " OK, and we can use now our Walmart stock exchange price example to put a couple of elements."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 645.0,
+            "end": 650.12,
+            "text": " So here I created a queue using this queue object."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 650.92,
+            "end": 656.28,
+            "text": " And then I have inserted a couple of dictionary elements,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 656.28,
+            "end": 659.88,
+            "text": " which represents Walmart stock price."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 659.88,
+            "end": 661.24,
+            "text": " OK, so I have a typo."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 661.24,
+            "end": 662.52,
+            "text": " I'm going to remove that."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 662.52,
+            "end": 664.44,
+            "text": " And these are the stock prices."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 664.44,
+            "end": 670.12,
+            "text": " So at 11 o'clock, one minute, 11 o'clock, two minutes, three minutes, different prices."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 671.24,
+            "end": 675.4,
+            "text": " And I use enqueue to put all those elements in the queue."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 675.4,
+            "end": 679.88,
+            "text": " When I print pq.buffer, it will show me all these elements."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 680.12,
+            "end": 681.08,
+            "text": " OK, one by one."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 682.36,
+            "end": 691.24,
+            "text": " And when I do pq.dq, so just think about this as your Yahoo Finance code."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 691.24,
+            "end": 696.36,
+            "text": " So the engineering team on the Yahoo Finance side, they will use DQ,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 696.36,
+            "end": 702.68,
+            "text": " whereas on your stock exchange side, they will enqueue all the prices."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 702.68,
+            "end": 705.08,
+            "text": " OK, so at Yahoo Finance, when I say DQ,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 705.72,
+            "end": 709.48,
+            "text": " DQUE, again a typo."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 710.2,
+            "end": 713.96,
+            "text": " I will get the first prize at 11 o'clock and one minute."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 713.96,
+            "end": 720.9200000000001,
+            "text": " When I run this same code again, see 11 o'clock and two same code again, 11 o'clock three."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 720.9200000000001,
+            "end": 725.32,
+            "text": " So this way I can keep on accessing these elements one by one."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 725.32,
+            "end": 728.0400000000001,
+            "text": " I just quickly show you the size method."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 728.0400000000001,
+            "end": 729.72,
+            "text": " So I ran this again."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 729.72,
+            "end": 737.0,
+            "text": " And if you do pq.size, it prints the size as three."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 737.0,
+            "end": 739.08,
+            "text": " So that's all I had for coding part."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 739.08,
+            "end": 742.76,
+            "text": " There is a website called bigocheteach.com,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 742.76,
+            "end": 747.1600000000001,
+            "text": " which will show you the big O complexities for different data structures."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 747.1600000000001,
+            "end": 753.0,
+            "text": " So here in the queue data structure, average access and search complexity is order of n,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 753.5600000000001,
+            "end": 756.6,
+            "text": " whereas insertion and deletion is order of one."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 756.6,
+            "end": 759.1600000000001,
+            "text": " And these are the worst case complexities."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 759.16,
+            "end": 760.36,
+            "text": " So you can refer to that."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 761.0799999999999,
+            "end": 766.04,
+            "text": " I'm going to create more tutorials where I will be comparing different data structures"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 766.04,
+            "end": 771.4,
+            "text": " for different type of problems and we'll be doing in-depth big O analysis at that point."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 772.4399999999999,
+            "end": 778.04,
+            "text": " Now moving to the most interesting part of this tutorial, which is an exercise."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 778.04,
+            "end": 782.28,
+            "text": " Yes, I have an exercise for you all."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 782.92,
+            "end": 786.4399999999999,
+            "text": " And let me open that this GitHub MD page."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 787.0,
+            "end": 791.8800000000001,
+            "text": " I'm going to provide a link of this in video description so you can refer to the exercise."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 792.9200000000001,
+            "end": 795.4000000000001,
+            "text": " We have two exercise for this tutorial."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 796.2,
+            "end": 797.8800000000001,
+            "text": " You can just read through the description."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 798.6800000000001,
+            "end": 801.08,
+            "text": " I have provided some important links here."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 801.8800000000001,
+            "end": 804.44,
+            "text": " So let me repeat the same thing again and again."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 804.44,
+            "end": 806.44,
+            "text": " I know I'm becoming very boring."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 806.44,
+            "end": 810.0400000000001,
+            "text": " Just by watching the tutorial, you are not going to learn any coding."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 810.0400000000001,
+            "end": 811.6400000000001,
+            "text": " It is a waste of your time."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 812.6,
+            "end": 815.48,
+            "text": " You can learn coding only by practicing it."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 816.7600000000001,
+            "end": 822.84,
+            "text": " And these exercises are the best way to practice whatever you have learned in my video."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 823.4000000000001,
+            "end": 824.6,
+            "text": " So go ahead."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 825.5600000000001,
+            "end": 827.8000000000001,
+            "text": " Practice it on your own first."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 827.8000000000001,
+            "end": 831.8000000000001,
+            "text": " And once you have given it a try, you can click on the solution link"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 832.36,
+            "end": 835.5600000000001,
+            "text": " and refer to the solution that I have provided."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 835.5600000000001,
+            "end": 839.0,
+            "text": " But do not click on the solution directly."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 839.0,
+            "end": 843.6400000000001,
+            "text": " Otherwise, it will inject COVID-19 virus on your computer"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 843.64,
+            "end": 846.76,
+            "text": " and your virus will get 105 degree fever."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 846.76,
+            "end": 847.3199999999999,
+            "text": " Okay."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 847.3199999999999,
+            "end": 849.72,
+            "text": " So if you want to save your laptop, your computer,"
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 850.52,
+            "end": 854.76,
+            "text": " try it on your own first and then look at the solution."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 854.76,
+            "end": 855.24,
+            "text": " All right."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 855.8,
+            "end": 858.12,
+            "text": " Thank you very much for watching."
+        },
+        {
+            "number": "08",
+            "title": "Queue",
+            "start": 858.12,
+            "end": 858.92,
+            "text": " Bye."
+        }
+    ],
+    "text": " We're going to discuss Q data structure in this tutorial and here is a list of topics along with their timeline. So if you want to skip ahead, feel free. You might have used portal such as Yahoo Finance or money control dot com to track down the stock prices. Now, the way these portals get stock prices is from stock exchanges such as New York Stock Exchange. And if you look at the technical architecture, the engineering team sitting at New York Stock Exchange will be supplying the prices. Let's say these are the prices for a Walmart stock at 11 o'clock, one minute. The price was 131 and then at two minute the price was 132.12. They supply these prices continuously to a portal like Yahoo Finance and they will display various charts and information. Now, going deeper into technical architecture, one way to solve this problem would be the engineering team at Yahoo Finance will develop an HTTP server which can accept the HTTP post request coming in from New York Stock Exchange. So the engineering team sitting here in NYSC would make HTTP post calls along with these JSON objects. This could be one architecture and it will work this way. You can supply the stock prices to the other end. But there are a couple of issues with this architecture. The first problem is what if the HTTP server is down? In that case, these guys will be making the calls and it will result into loss of messages. So the prices during the time frame that the HTTP server was down would be lost. So all these prices will be lost. And for Yahoo Finance, let's say after five minutes, the server comes back up. There is no way to retrieve those old prices because they made these synchronous calls, which Yahoo Finance guys couldn't process because their server was down. And now you lost all that information. Other issue is tomorrow if Google Finance wants to receive the same pricing feed, now the engineering team at NYSC will have to change their code and use Google's URL to supply them the prices. This is called tightly coupled architecture. And it has a lot of issues such as every time you want to onboard a new consumer, you have to make code changes and the system is tightly coupled. Let's say if there is any change on the consumer side, then producer side will also have to change. And it's a nasty infrastructure. There are just a lot of issues. What if you had a memory buffer like this where NYSC can just put the prices one by one. So at 11 o'clock, one minute, they put this price at two minute. They put this price and they just keep on pushing these prices. And on the other hand side, Yahoo Finance or Google Finance guys can receive these prices in the order that they were pushed in. Now, there are ways where once Yahoo Finance consumes this particular price, you know, their pointer will move here so that Google Finance can still consume this. It's not like once Yahoo Finance consume this price, Google Finance cannot consume it. They will have a different pointer. So that will work out. So don't worry about that. But this data structure that we used here is called Q and Q allows you to establish loose coupling. So when there is a loose coupling between these system tomorrow, let's say if money control dot com wants to use these prices, NYSC doesn't have to make any change, actually. They can just keep on pushing the prices to the same memory buffer and money control can just consume it. So it's a very flexible infrastructure with minimum amount of issue. This problem is also called producer consumer problem, where one entity is producing some information and one other entity is consuming the information produced by a producer in a way that they are not tightly coupled here. Whatever is pushed first in the buffer is consumed first. Hence, it is called FIFO or first in first out data structure. If you remember from our last stack data structure, it was last in first out versus Q is first in first out. And you have already noticed Q in real life. Let's say if you are at a movie theater buying tickets, whoever is standing first will get the first turn. So it's like first in first out. These are the code snippets in different programming languages for Q along with the Q classes. For example, Java uses linked list as a Q implementation. So this is not a typo. It actually uses linked list as an implementation for Q. So Q is an interface which is implemented by linked list data structure. Here you see like you are adding 5 and 89 and when you say remove, you will get 5 back. Similarly, in Python, you can use one of these three approaches to implement Q. Now we'll see how to use Q in Python. You can use list as a Q in Python. Here I have created a list called Walmart stock price Q. And whenever you want to insert an element in the queue, you can use this insert operation. You're always inserting at the 0th position. OK, so the first price that you had was this and the second price you had was this, let's say. And let me insert one more price called 135. Every time when I insert an element at 0th position, remaining elements get pushed forward. OK, when you do this and when I look at my queue right now. So the queue will look like this. So you see you inserted 131 first. So 131 is here, then 132, 135. Now when you do pop, Q is first in first out data structure stack is last in first out. So when I do pop, just tell me what do you expect to get out of this pop operation? It is first in first out. So the first thing that was in was 131.10. When you do pop, see you got that thing back. When you do pop again, you will get 132.12. Pop again, you got the last element 135. Now my queue is empty. So when I do pop again, imagine what's going to happen. Yes, it's going to throw an exception. While list can work OK as a queue, it has problems associated with dynamic array. In our past tutorials, we have seen what kind of issues you might face when you are using dynamic array, such as when you're allocating new elements and if it exceeds the capacity, it will have to allocate new memory area and then it will have to copy all those elements. OK, so using list is not very much recommended as a queue. You can use other approach, which is using DQ from collections module. Now in last tutorial, we used DQ as a stack. So DQ is double ended queue. It's very flexible. It can be used as a stack as well as a queue. So here I have created a variable called queue, which is an instance of DQ. And let's see how we can use it as our queue data structure. So this has a function called append left. This is the documentation of DQ. If it was stacked, we would have used append. We already did that in our last tutorial on stack. But in queue, you're always appending at the left hand side. So I'll append bunch of values. OK, so let me append whatever some random values. Whatever some random values. And then when I do queue.pop, tell me what do you expect? Queue is first in first out data structure. So whoever got first in, you know, five that comes out first. Very obvious, like if you're standing in a queue to buy a ticket for your train, whoever got into queue first will get his ticket first. Right. It's just a simple principle of queue that we use in our day to day life. And now you then you do queue.pop and you get 27 back. You do queue.pop one more time and it will throw you an exception. So now let's implement a proper queue class in Python using collection.dq. And just to save some time, I'm going to just copy paste the whole class because the class implementation is pretty simple. Here I'm creating a class where there is a class object called buffer, which is an instance of DQ. Queue will typically have enqueue and DQ method. Enqueue is placing an element in the queue. It's like you are standing in the queue to buy your movie ticket. And DQ means you bought your ticket. So now you are out of the queue. And these are helper methods, whether the queue is empty or not. And what is the size? So if you look at this class, pretty straightforward, very, very simple class. OK, and we can use now our Walmart stock exchange price example to put a couple of elements. So here I created a queue using this queue object. And then I have inserted a couple of dictionary elements, which represents Walmart stock price. OK, so I have a typo. I'm going to remove that. And these are the stock prices. So at 11 o'clock, one minute, 11 o'clock, two minutes, three minutes, different prices. And I use enqueue to put all those elements in the queue. When I print pq.buffer, it will show me all these elements. OK, one by one. And when I do pq.dq, so just think about this as your Yahoo Finance code. So the engineering team on the Yahoo Finance side, they will use DQ, whereas on your stock exchange side, they will enqueue all the prices. OK, so at Yahoo Finance, when I say DQ, DQUE, again a typo. I will get the first prize at 11 o'clock and one minute. When I run this same code again, see 11 o'clock and two same code again, 11 o'clock three. So this way I can keep on accessing these elements one by one. I just quickly show you the size method. So I ran this again. And if you do pq.size, it prints the size as three. So that's all I had for coding part. There is a website called bigocheteach.com, which will show you the big O complexities for different data structures. So here in the queue data structure, average access and search complexity is order of n, whereas insertion and deletion is order of one. And these are the worst case complexities. So you can refer to that. I'm going to create more tutorials where I will be comparing different data structures for different type of problems and we'll be doing in-depth big O analysis at that point. Now moving to the most interesting part of this tutorial, which is an exercise. Yes, I have an exercise for you all. And let me open that this GitHub MD page. I'm going to provide a link of this in video description so you can refer to the exercise. We have two exercise for this tutorial. You can just read through the description. I have provided some important links here. So let me repeat the same thing again and again. I know I'm becoming very boring. Just by watching the tutorial, you are not going to learn any coding. It is a waste of your time. You can learn coding only by practicing it. And these exercises are the best way to practice whatever you have learned in my video. So go ahead. Practice it on your own first. And once you have given it a try, you can click on the solution link and refer to the solution that I have provided. But do not click on the solution directly. Otherwise, it will inject COVID-19 virus on your computer and your virus will get 105 degree fever. Okay. So if you want to save your laptop, your computer, try it on your own first and then look at the solution. All right. Thank you very much for watching. Bye."
+}
